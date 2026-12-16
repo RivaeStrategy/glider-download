@@ -1,187 +1,171 @@
 {
  "version": 3,
  "country": "CA",
- "netflixWeek": "2026-12-06",
+ "netflixWeek": "2026-12-13",
  "movies": [
+  {
+   "title": "Bad Day",
+   "year": "2026",
+   "kind": "movie",
+   "points": 21.8,
+   "score": null,
+   "charts": [
+    "Netflix CA #1",
+    "Netflix US #2",
+    "Simkl #3"
+   ],
+   "source": "Netflix",
+   "rank": 1
+  },
   {
    "title": "You Can See Everything",
    "year": "2026",
    "kind": "movie",
-   "points": 26.2,
+   "points": 20.0,
    "score": 98,
    "charts": [
-    "Apple TV CA #1",
-    "Apple TV US #1",
-    "Simkl #3"
+    "Apple TV CA #2",
+    "Apple TV US #3",
+    "Simkl #8"
    ],
    "source": "Apple TV",
-   "rank": 1
+   "rank": 2
   },
   {
    "title": "The Odyssey",
    "year": "2026",
    "kind": "movie",
-   "points": 21.8,
+   "points": 16.0,
    "score": 88,
-   "charts": [
-    "Apple TV CA #3",
-    "Apple TV US #2",
-    "Simkl #4"
-   ],
-   "source": "Apple TV",
-   "rank": 3
-  },
-  {
-   "title": "In a Holidaze",
-   "year": "2026",
-   "kind": "movie",
-   "points": 17.0,
-   "score": null,
-   "charts": [
-    "Netflix CA #1",
-    "Netflix US #2",
-    "Simkl #9"
-   ],
-   "source": "Netflix",
-   "rank": 1
-  },
-  {
-   "title": "Spider-Man: Brand New Day",
-   "year": "2026",
-   "kind": "movie",
-   "points": 15.6,
-   "score": 66,
-   "charts": [
-    "Apple TV CA #4",
-    "Apple TV US #3",
-    "Simkl #7"
-   ],
-   "source": "Apple TV",
-   "rank": 4
-  },
-  {
-   "title": "Clayface",
-   "year": "2026",
-   "kind": "movie",
-   "points": 15.2,
-   "score": 58,
-   "charts": [
-    "Apple TV CA #8",
-    "Apple TV US #4",
-    "Simkl #1"
-   ],
-   "source": "Apple TV",
-   "rank": 8
-  },
-  {
-   "title": "Dr. Seuss' The Grinch",
-   "year": null,
-   "kind": "movie",
-   "points": 13.8,
-   "score": null,
-   "charts": [
-    "Netflix CA #2",
-    "Netflix US #3"
-   ],
-   "source": "Netflix",
-   "rank": 2
-  },
-  {
-   "title": "Resident Evil",
-   "year": "2026",
-   "kind": "movie",
-   "points": 12.6,
-   "score": null,
-   "charts": [
-    "Apple TV CA #2",
-    "Apple TV US #5"
-   ],
-   "source": "Apple TV",
-   "rank": 2
-  },
-  {
-   "title": "Wildwood",
-   "year": "2026",
-   "kind": "movie",
-   "points": 10.6,
-   "score": 88,
-   "charts": [
-    "Apple TV CA #7",
-    "Apple TV US #6",
-    "Simkl #10"
-   ],
-   "source": "Apple TV",
-   "rank": 7
-  },
-  {
-   "title": "All for Christmas",
-   "year": null,
-   "kind": "movie",
-   "points": 8.8,
-   "score": null,
-   "charts": [
-    "Netflix CA #4",
-    "Netflix US #8"
-   ],
-   "source": "Netflix",
-   "rank": 4
-  },
-  {
-   "title": "Flight Risk",
-   "year": null,
-   "kind": "movie",
-   "points": 8.0,
-   "score": 38,
-   "charts": [
-    "Netflix CA #3"
-   ],
-   "source": "Netflix",
-   "rank": 3
-  },
-  {
-   "title": "Heart of the Beast",
-   "year": "2026",
-   "kind": "movie",
-   "points": 8.0,
-   "score": 66,
    "charts": [
     "Apple TV CA #6",
-    "Apple TV US #7"
+    "Apple TV US #4",
+    "Simkl #6"
    ],
    "source": "Apple TV",
    "rank": 6
   },
   {
-   "title": "The Mosquito Bowl",
-   "year": null,
+   "title": "Spider-Man: Brand New Day",
+   "year": "2026",
    "kind": "movie",
-   "points": 7.6,
-   "score": null,
+   "points": 15.2,
+   "score": 66,
    "charts": [
-    "Netflix CA #7",
-    "Netflix US #5"
-   ],
-   "source": "Netflix",
-   "rank": 7
-  },
-  {
-   "title": "Dune",
-   "year": "2021",
-   "kind": "movie",
-   "points": 7.4,
-   "score": 74,
-   "charts": [
-    "Apple TV CA #5"
+    "Apple TV CA #5",
+    "Apple TV US #2",
+    "Simkl #7"
    ],
    "source": "Apple TV",
    "rank": 5
   },
   {
-   "title": "The Man with the Bag",
+   "title": "Dune: Part Two",
+   "year": "2024",
+   "kind": "movie",
+   "points": 13.1,
+   "score": 79,
+   "charts": [
+    "Apple TV CA #1",
+    "Apple TV US #9"
+   ],
+   "source": "Apple TV",
+   "rank": 1
+  },
+  {
+   "title": "Dr. Seuss' The Grinch",
+   "year": null,
+   "kind": "movie",
+   "points": 13.0,
+   "score": null,
+   "charts": [
+    "Netflix CA #4",
+    "Netflix US #1"
+   ],
+   "source": "Netflix",
+   "rank": 4
+  },
+  {
+   "title": "I Play Rocky",
+   "year": "2026",
+   "kind": "movie",
+   "points": 13.0,
+   "score": null,
+   "charts": [
+    "Apple TV CA #4",
+    "Apple TV US #1"
+   ],
+   "source": "Apple TV",
+   "rank": 4
+  },
+  {
+   "title": "In a Holidaze",
+   "year": null,
+   "kind": "movie",
+   "points": 12.2,
+   "score": null,
+   "charts": [
+    "Netflix CA #3",
+    "Netflix US #4"
+   ],
+   "source": "Netflix",
+   "rank": 3
+  },
+  {
+   "title": "Roofman",
+   "year": null,
+   "kind": "movie",
+   "points": 9.6,
+   "score": 66,
+   "charts": [
+    "Netflix CA #2"
+   ],
+   "source": "Netflix",
+   "rank": 2
+  },
+  {
+   "title": "Dune",
+   "year": "2021",
+   "kind": "movie",
+   "points": 9.4,
+   "score": 74,
+   "charts": [
+    "Apple TV CA #3"
+   ],
+   "source": "Apple TV",
+   "rank": 3
+  },
+  {
+   "title": "Clayface",
+   "year": "2026",
+   "kind": "movie",
+   "points": 8.6,
+   "score": 58,
+   "charts": [
+    "Apple TV US #10",
+    "Simkl #1"
+   ],
+   "source": "Apple TV US",
+   "rank": 10
+  },
+  {
+   "title": "Wildwood",
+   "year": "2026",
+   "kind": "movie",
+   "points": 7.6,
+   "score": 88,
+   "charts": [
+    "Simkl #5"
+   ],
+   "source": "Simkl",
+   "rank": 5
+  },
+  {
+   "title": "How to Rob a Bank",
    "year": "2026",
    "kind": "movie",
    "points": 7.2,
-   "score": 44,
+   "score": null,
    "charts": [
     "Simkl #2"
    ],
@@ -201,23 +185,62 @@
    "rank": 5
   },
   {
-   "title": "The Super Mario Galaxy Movie",
-   "year": null,
+   "title": "Batman: Knightfall Part 2: Knightquest",
+   "year": "2026",
    "kind": "movie",
-   "points": 6.0,
-   "score": 37,
+   "points": 6.6,
+   "score": null,
    "charts": [
-    "Netflix US #1"
+    "Apple TV CA #8",
+    "Apple TV US #5"
    ],
-   "source": "Netflix US",
-   "rank": 1
+   "source": "Apple TV",
+   "rank": 8
   },
   {
-   "title": "Guarding Stars",
+   "title": "Paper Tiger",
+   "year": "2026",
+   "kind": "movie",
+   "points": 5.9,
+   "score": 79,
+   "charts": [
+    "Apple TV CA #10",
+    "Apple TV US #6"
+   ],
+   "source": "Apple TV",
+   "rank": 10
+  },
+  {
+   "title": "Resident Evil",
+   "year": "2026",
+   "kind": "movie",
+   "points": 5.8,
+   "score": null,
+   "charts": [
+    "Apple TV CA #7",
+    "Apple TV US #8"
+   ],
+   "source": "Apple TV",
+   "rank": 7
+  },
+  {
+   "title": "The Man with the Bag",
+   "year": "2026",
+   "kind": "movie",
+   "points": 5.6,
+   "score": 44,
+   "charts": [
+    "Simkl #4"
+   ],
+   "source": "Simkl",
+   "rank": 4
+  },
+  {
+   "title": "Daddy's Home 2",
    "year": null,
    "kind": "movie",
    "points": 5.0,
-   "score": null,
+   "score": 30,
    "charts": [
     "Netflix CA #6"
    ],
@@ -225,16 +248,29 @@
    "rank": 6
   },
   {
-   "title": "The Peanuts Movie",
+   "title": "Heart of the Beast",
+   "year": "2026",
+   "kind": "movie",
+   "points": 5.0,
+   "score": 66,
+   "charts": [
+    "Apple TV CA #9",
+    "Apple TV US #7"
+   ],
+   "source": "Apple TV",
+   "rank": 9
+  },
+  {
+   "title": "Gifted",
    "year": null,
    "kind": "movie",
-   "points": 4.9,
-   "score": 67,
+   "points": 4.8,
+   "score": 60,
    "charts": [
-    "Netflix US #4"
+    "Netflix US #3"
    ],
    "source": "Netflix US",
-   "rank": 4
+   "rank": 3
   },
   {
    "title": "Shrek",
@@ -249,71 +285,47 @@
    "rank": 7
   },
   {
-   "title": "Whalefall",
-   "year": "2026",
+   "title": "The Peanuts Movie",
+   "year": null,
    "kind": "movie",
-   "points": 4.8,
-   "score": null,
+   "points": 4.3,
+   "score": 67,
    "charts": [
-    "Simkl #5"
+    "Netflix US #5"
    ],
-   "source": "Simkl",
+   "source": "Netflix US",
    "rank": 5
   },
   {
-   "title": "Street Fighter",
-   "year": "2026",
-   "kind": "movie",
-   "points": 4.6,
-   "score": 46,
-   "charts": [
-    "Apple TV US #10",
-    "Simkl #6"
-   ],
-   "source": "Apple TV US",
-   "rank": 10
-  },
-  {
-   "title": "Dune: Part Two",
-   "year": "2024",
-   "kind": "movie",
-   "points": 3.9,
-   "score": 79,
-   "charts": [
-    "Apple TV CA #9"
-   ],
-   "source": "Apple TV",
-   "rank": 9
-  },
-  {
-   "title": "Steps",
+   "title": "Last Holiday",
    "year": null,
    "kind": "movie",
-   "points": 3.6,
-   "score": null,
+   "points": 4.0,
+   "score": 52,
    "charts": [
-    "Netflix CA #8",
-    "Netflix US #10"
+    "Netflix CA #7"
+   ],
+   "source": "Netflix",
+   "rank": 7
+  },
+  {
+   "title": "The Secret Life of Pets 2",
+   "year": null,
+   "kind": "movie",
+   "points": 3.0,
+   "score": 55,
+   "charts": [
+    "Netflix CA #8"
    ],
    "source": "Netflix",
    "rank": 8
   },
   {
-   "title": "Naza",
-   "year": "2026",
-   "kind": "movie",
-   "points": 3.4,
-   "score": 94,
-   "charts": [],
-   "source": "Critics",
-   "rank": 1
-  },
-  {
-   "title": "The Kitchen",
+   "title": "The Super Mario Galaxy Movie",
    "year": null,
    "kind": "movie",
    "points": 3.0,
-   "score": 35,
+   "score": 37,
    "charts": [
     "Netflix US #6"
    ],
@@ -331,18 +343,6 @@
    "rank": 1
   },
   {
-   "title": "Coyote vs. Acme",
-   "year": "2026",
-   "kind": "movie",
-   "points": 2.7,
-   "score": 77,
-   "charts": [
-    "Apple TV CA #10"
-   ],
-   "source": "Apple TV",
-   "rank": 10
-  },
-  {
    "title": "Club Kid",
    "year": "2026",
    "kind": "movie",
@@ -353,19 +353,19 @@
    "rank": 1
   },
   {
-   "title": "How to Rob a Bank",
-   "year": "2026",
+   "title": "Shrek 2",
+   "year": null,
    "kind": "movie",
-   "points": 2.4,
-   "score": null,
+   "points": 2.1,
+   "score": 75,
    "charts": [
-    "Simkl #8"
+    "Netflix US #10"
    ],
-   "source": "Simkl",
-   "rank": 8
+   "source": "Netflix US",
+   "rank": 10
   },
   {
-   "title": "Panama",
+   "title": "Guarding Stars",
    "year": null,
    "kind": "movie",
    "points": 2.0,
@@ -379,11 +379,11 @@
  ],
  "shows": [
   {
-   "title": "The Wire",
+   "title": "Silicon Valley",
    "year": null,
    "kind": "series",
-   "points": 19.3,
-   "score": 93,
+   "points": 18.5,
+   "score": 85,
    "charts": [
     "Apple TV CA #1",
     "Apple TV US #1"
@@ -392,70 +392,82 @@
    "rank": 1
   },
   {
-   "title": "Trinity",
+   "title": "The Murder of JonBenét Ramsey",
    "year": null,
    "kind": "series",
-   "points": 15.9,
-   "score": 65,
+   "points": 16.0,
+   "score": null,
    "charts": [
     "Netflix CA #1",
-    "Netflix US #2"
+    "Netflix US #1"
    ],
    "source": "Netflix",
    "rank": 1
   },
   {
+   "title": "Las Vegas",
+   "year": null,
+   "kind": "series",
+   "points": 14.8,
+   "score": 74,
+   "charts": [
+    "Apple TV CA #3",
+    "Apple TV US #2"
+   ],
+   "source": "Apple TV",
+   "rank": 3
+  },
+  {
    "title": "Pride and Prejudice",
    "year": null,
    "kind": "series",
-   "points": 14.4,
+   "points": 14.0,
    "score": 88,
    "charts": [
+    "Netflix CA #4",
+    "Netflix US #4"
+   ],
+   "source": "Netflix",
+   "rank": 4
+  },
+  {
+   "title": "Trinity",
+   "year": null,
+   "kind": "series",
+   "points": 13.9,
+   "score": 65,
+   "charts": [
     "Netflix CA #3",
-    "Netflix US #5"
+    "Netflix US #2"
    ],
    "source": "Netflix",
    "rank": 3
   },
   {
-   "title": "From",
+   "title": "Selling Sunset",
    "year": null,
    "kind": "series",
-   "points": 14.1,
-   "score": 77,
+   "points": 13.1,
+   "score": 65,
    "charts": [
-    "Netflix CA #5",
-    "Apple TV CA #7",
-    "Apple TV US #7"
+    "Netflix CA #2",
+    "Netflix US #5"
    ],
    "source": "Netflix",
-   "rank": 5
+   "rank": 2
   },
   {
-   "title": "Ballers",
+   "title": "The Six Million Dollar Man",
    "year": null,
    "kind": "series",
-   "points": 13.4,
-   "score": 76,
+   "points": 12.9,
+   "score": 71,
    "charts": [
     "Apple TV CA #4",
     "Apple TV US #3"
    ],
    "source": "Apple TV",
    "rank": 4
-  },
-  {
-   "title": "The Trials of Karen Read",
-   "year": null,
-   "kind": "series",
-   "points": 13.2,
-   "score": null,
-   "charts": [
-    "Netflix CA #2",
-    "Netflix US #4"
-   ],
-   "source": "Netflix",
-   "rank": 2
   },
   {
    "title": "Crime in Progress",
@@ -482,44 +494,6 @@
    "rank": 1
   },
   {
-   "title": "The Sopranos",
-   "year": null,
-   "kind": "series",
-   "points": 11.0,
-   "score": 92,
-   "charts": [
-    "Apple TV CA #5",
-    "Apple TV US #8"
-   ],
-   "source": "Apple TV",
-   "rank": 5
-  },
-  {
-   "title": "The Good Place",
-   "year": null,
-   "kind": "series",
-   "points": 10.2,
-   "score": 82,
-   "charts": [
-    "Apple TV CA #3"
-   ],
-   "source": "Apple TV",
-   "rank": 3
-  },
-  {
-   "title": "Salish's 12 Games of Christmas",
-   "year": null,
-   "kind": "series",
-   "points": 10.0,
-   "score": null,
-   "charts": [
-    "Netflix CA #4",
-    "Netflix US #6"
-   ],
-   "source": "Netflix",
-   "rank": 4
-  },
-  {
    "title": "Tulsa King",
    "year": "2022",
    "kind": "series",
@@ -532,30 +506,43 @@
    "rank": 2
   },
   {
-   "title": "NCIS: Los Angeles",
+   "title": "Raw",
    "year": null,
    "kind": "series",
-   "points": 8.8,
-   "score": 68,
+   "points": 8.6,
+   "score": 72,
    "charts": [
-    "Apple TV CA #6",
-    "Apple TV US #6"
-   ],
-   "source": "Apple TV",
-   "rank": 6
-  },
-  {
-   "title": "Danny Go!",
-   "year": null,
-   "kind": "series",
-   "points": 7.7,
-   "score": 83,
-   "charts": [
-    "Netflix CA #8",
+    "Netflix CA #6",
     "Netflix US #7"
    ],
    "source": "Netflix",
-   "rank": 8
+   "rank": 6
+  },
+  {
+   "title": "From",
+   "year": null,
+   "kind": "series",
+   "points": 8.5,
+   "score": 77,
+   "charts": [
+    "Netflix CA #7",
+    "Apple TV CA #10",
+    "Apple TV US #8"
+   ],
+   "source": "Netflix",
+   "rank": 7
+  },
+  {
+   "title": "Only Murders in the Building",
+   "year": "2021",
+   "kind": "series",
+   "points": 7.6,
+   "score": 80,
+   "charts": [
+    "Simkl #4"
+   ],
+   "source": "Simkl",
+   "rank": 4
   },
   {
    "title": "Percy Jackson and the Olympians",
@@ -570,35 +557,24 @@
    "rank": 3
   },
   {
+   "title": "Danny Go!",
+   "year": null,
+   "kind": "series",
+   "points": 7.1,
+   "score": 83,
+   "charts": [
+    "Netflix CA #8",
+    "Netflix US #8"
+   ],
+   "source": "Netflix",
+   "rank": 8
+  },
+  {
    "title": "Nocturne",
    "year": "2026",
    "kind": "series",
-   "points": 7.0,
+   "points": 6.2,
    "score": 74,
-   "charts": [
-    "Simkl #4"
-   ],
-   "source": "Simkl",
-   "rank": 4
-  },
-  {
-   "title": "The Hunting Wives",
-   "year": null,
-   "kind": "series",
-   "points": 6.8,
-   "score": 68,
-   "charts": [
-    "Netflix US #1"
-   ],
-   "source": "Netflix US",
-   "rank": 1
-  },
-  {
-   "title": "Tracker",
-   "year": "2024",
-   "kind": "series",
-   "points": 6.0,
-   "score": 72,
    "charts": [
     "Simkl #5"
    ],
@@ -606,72 +582,11 @@
    "rank": 5
   },
   {
-   "title": "China Beach",
-   "year": null,
+   "title": "Scrubs",
+   "year": "2026",
    "kind": "series",
-   "points": 5.8,
+   "points": 6.2,
    "score": 82,
-   "charts": [
-    "Apple TV US #5"
-   ],
-   "source": "Apple TV US",
-   "rank": 5
-  },
-  {
-   "title": "Star Trek: Strange New Worlds",
-   "year": null,
-   "kind": "series",
-   "points": 5.8,
-   "score": 82,
-   "charts": [
-    "Apple TV CA #8",
-    "Apple TV US #10"
-   ],
-   "source": "Apple TV",
-   "rank": 8
-  },
-  {
-   "title": "Selling Sunset",
-   "year": null,
-   "kind": "series",
-   "points": 5.5,
-   "score": 65,
-   "charts": [
-    "Netflix CA #6"
-   ],
-   "source": "Netflix",
-   "rank": 6
-  },
-  {
-   "title": "Buffy The Vampire Slayer, Complete Series",
-   "year": null,
-   "kind": "series",
-   "points": 5.4,
-   "score": null,
-   "charts": [
-    "Apple TV US #2"
-   ],
-   "source": "Apple TV US",
-   "rank": 2
-  },
-  {
-   "title": "Collect & Praise",
-   "year": null,
-   "kind": "series",
-   "points": 4.8,
-   "score": null,
-   "charts": [
-    "Netflix US #3"
-   ],
-   "source": "Netflix US",
-   "rank": 3
-  },
-  {
-   "title": "The Lord of the Rings: The Rings of Power",
-   "year": "2022",
-   "kind": "series",
-   "points": 4.8,
-   "score": 68,
    "charts": [
     "Simkl #6"
    ],
@@ -679,19 +594,115 @@
    "rank": 6
   },
   {
-   "title": "Scrubs",
-   "year": "2026",
+   "title": "C.B. Strike: The Running Grave",
+   "year": null,
    "kind": "series",
-   "points": 4.6,
+   "points": 6.0,
+   "score": null,
+   "charts": [
+    "Apple TV CA #5"
+   ],
+   "source": "Apple TV",
+   "rank": 5
+  },
+  {
+   "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
+   "year": null,
+   "kind": "series",
+   "points": 6.0,
+   "score": null,
+   "charts": [
+    "Netflix CA #5"
+   ],
+   "source": "Netflix",
+   "rank": 5
+  },
+  {
+   "title": "Ted",
+   "year": null,
+   "kind": "series",
+   "points": 5.9,
+   "score": 79,
+   "charts": [
+    "Apple TV CA #7"
+   ],
+   "source": "Apple TV",
+   "rank": 7
+  },
+  {
+   "title": "The Hunting Wives",
+   "year": null,
+   "kind": "series",
+   "points": 5.6,
+   "score": 68,
+   "charts": [
+    "Netflix US #3"
+   ],
+   "source": "Netflix US",
+   "rank": 3
+  },
+  {
+   "title": "Modern Family",
+   "year": null,
+   "kind": "series",
+   "points": 5.5,
+   "score": 85,
+   "charts": [
+    "Apple TV US #6"
+   ],
+   "source": "Apple TV US",
+   "rank": 6
+  },
+  {
+   "title": "Abbott Elementary",
+   "year": "2021",
+   "kind": "series",
+   "points": 5.4,
    "score": 82,
    "charts": [
-    "Simkl #8"
+    "Simkl #7"
    ],
    "source": "Simkl",
+   "rank": 7
+  },
+  {
+   "title": "30 Rock, Seasons 1-7 Collection",
+   "year": null,
+   "kind": "series",
+   "points": 5.0,
+   "score": null,
+   "charts": [
+    "Apple TV CA #6"
+   ],
+   "source": "Apple TV",
+   "rank": 6
+  },
+  {
+   "title": "The Pitt",
+   "year": null,
+   "kind": "series",
+   "points": 4.9,
+   "score": 89,
+   "charts": [
+    "Apple TV CA #9"
+   ],
+   "source": "Apple TV",
+   "rank": 9
+  },
+  {
+   "title": "Will & Grace",
+   "year": null,
+   "kind": "series",
+   "points": 4.4,
+   "score": 74,
+   "charts": [
+    "Apple TV CA #8"
+   ],
+   "source": "Apple TV",
    "rank": 8
   },
   {
-   "title": "The Chosen, Seasons 1-5",
+   "title": "Buffy The Vampire Slayer, Complete Series",
    "year": null,
    "kind": "series",
    "points": 4.2,
@@ -703,90 +714,77 @@
    "rank": 4
   },
   {
-   "title": "World War II: Behind Enemy Lines",
+   "title": "Lanterns",
+   "year": null,
+   "kind": "series",
+   "points": 4.2,
+   "score": 78,
+   "charts": [
+    "Apple TV US #7"
+   ],
+   "source": "Apple TV US",
+   "rank": 7
+  },
+  {
+   "title": "Friends",
    "year": null,
    "kind": "series",
    "points": 4.0,
-   "score": null,
+   "score": 88,
    "charts": [
-    "Netflix CA #7"
+    "Apple TV US #9"
    ],
-   "source": "Netflix",
-   "rank": 7
-  },
-  {
-   "title": "Only Murders in the Building",
-   "year": "2021",
-   "kind": "series",
-   "points": 3.6,
-   "score": 80,
-   "charts": [
-    "Simkl #9"
-   ],
-   "source": "Simkl",
+   "source": "Apple TV US",
    "rank": 9
   },
   {
-   "title": "Marshals",
-   "year": "2026",
-   "kind": "series",
-   "points": 3.4,
-   "score": 62,
-   "charts": [
-    "Simkl #7"
-   ],
-   "source": "Simkl",
-   "rank": 7
-  },
-  {
-   "title": "The Body",
+   "title": "Miami Vice, The Season 1-5 Collection",
    "year": null,
    "kind": "series",
-   "points": 3.2,
+   "points": 3.6,
    "score": null,
    "charts": [
-    "Netflix CA #9",
-    "Netflix US #9"
+    "Apple TV US #5"
    ],
-   "source": "Netflix",
-   "rank": 9
+   "source": "Apple TV US",
+   "rank": 5
   }
  ],
  "trending": [
   {
-   "title": "You Can See Everything",
-   "year": "2026",
-   "kind": "movie",
-   "points": 26.2,
-   "score": 98,
-   "charts": [
-    "Apple TV CA #1",
-    "Apple TV US #1",
-    "Simkl #3"
-   ],
-   "source": "Apple TV",
-   "rank": 1
-  },
-  {
-   "title": "The Odyssey",
+   "title": "Bad Day",
    "year": "2026",
    "kind": "movie",
    "points": 21.8,
-   "score": 88,
+   "score": null,
    "charts": [
-    "Apple TV CA #3",
-    "Apple TV US #2",
-    "Simkl #4"
+    "Netflix CA #1",
+    "Netflix US #2",
+    "Simkl #3"
    ],
-   "source": "Apple TV",
-   "rank": 3
+   "source": "Netflix",
+   "rank": 1
   },
   {
-   "title": "The Wire",
+   "title": "You Can See Everything",
+   "year": "2026",
+   "kind": "movie",
+   "points": 20.0,
+   "score": 98,
+   "charts": [
+    "Apple TV CA #2",
+    "Apple TV US #3",
+    "Simkl #8"
+   ],
+   "source": "Apple TV",
+   "rank": 2
+  },
+  {
+   "title": "Silicon Valley",
    "year": null,
    "kind": "series",
-   "points": 19.3,
-   "score": 93,
+   "points": 18.5,
+   "score": 85,
    "charts": [
     "Apple TV CA #1",
     "Apple TV US #1"
@@ -795,106 +793,143 @@
    "rank": 1
   },
   {
-   "title": "In a Holidaze",
-   "year": "2026",
-   "kind": "movie",
-   "points": 17.0,
+   "title": "The Murder of JonBenét Ramsey",
+   "year": null,
+   "kind": "series",
+   "points": 16.0,
    "score": null,
    "charts": [
     "Netflix CA #1",
-    "Netflix US #2",
-    "Simkl #9"
+    "Netflix US #1"
    ],
    "source": "Netflix",
    "rank": 1
   },
   {
-   "title": "Trinity",
-   "year": null,
-   "kind": "series",
-   "points": 15.9,
-   "score": 65,
+   "title": "The Odyssey",
+   "year": "2026",
+   "kind": "movie",
+   "points": 16.0,
+   "score": 88,
    "charts": [
-    "Netflix CA #1",
-    "Netflix US #2"
+    "Apple TV CA #6",
+    "Apple TV US #4",
+    "Simkl #6"
    ],
-   "source": "Netflix",
-   "rank": 1
+   "source": "Apple TV",
+   "rank": 6
   },
   {
    "title": "Spider-Man: Brand New Day",
    "year": "2026",
    "kind": "movie",
-   "points": 15.6,
+   "points": 15.2,
    "score": 66,
    "charts": [
-    "Apple TV CA #4",
-    "Apple TV US #3",
+    "Apple TV CA #5",
+    "Apple TV US #2",
     "Simkl #7"
    ],
    "source": "Apple TV",
-   "rank": 4
+   "rank": 5
   },
   {
-   "title": "Clayface",
-   "year": "2026",
-   "kind": "movie",
-   "points": 15.2,
-   "score": 58,
+   "title": "Las Vegas",
+   "year": null,
+   "kind": "series",
+   "points": 14.8,
+   "score": 74,
    "charts": [
-    "Apple TV CA #8",
-    "Apple TV US #4",
-    "Simkl #1"
+    "Apple TV CA #3",
+    "Apple TV US #2"
    ],
    "source": "Apple TV",
-   "rank": 8
+   "rank": 3
   },
   {
    "title": "Pride and Prejudice",
    "year": null,
    "kind": "series",
-   "points": 14.4,
+   "points": 14.0,
    "score": 88,
    "charts": [
+    "Netflix CA #4",
+    "Netflix US #4"
+   ],
+   "source": "Netflix",
+   "rank": 4
+  },
+  {
+   "title": "Trinity",
+   "year": null,
+   "kind": "series",
+   "points": 13.9,
+   "score": 65,
+   "charts": [
     "Netflix CA #3",
-    "Netflix US #5"
+    "Netflix US #2"
    ],
    "source": "Netflix",
    "rank": 3
   },
   {
-   "title": "From",
-   "year": null,
-   "kind": "series",
-   "points": 14.1,
-   "score": 77,
+   "title": "Dune: Part Two",
+   "year": "2024",
+   "kind": "movie",
+   "points": 13.1,
+   "score": 79,
    "charts": [
-    "Netflix CA #5",
-    "Apple TV CA #7",
-    "Apple TV US #7"
+    "Apple TV CA #1",
+    "Apple TV US #9"
    ],
-   "source": "Netflix",
-   "rank": 5
+   "source": "Apple TV",
+   "rank": 1
   },
   {
-   "title": "Dr. Seuss' The Grinch",
+   "title": "Selling Sunset",
    "year": null,
-   "kind": "movie",
-   "points": 13.8,
-   "score": null,
+   "kind": "series",
+   "points": 13.1,
+   "score": 65,
    "charts": [
     "Netflix CA #2",
-    "Netflix US #3"
+    "Netflix US #5"
    ],
    "source": "Netflix",
    "rank": 2
   },
   {
-   "title": "Ballers",
+   "title": "Dr. Seuss' The Grinch",
+   "year": null,
+   "kind": "movie",
+   "points": 13.0,
+   "score": null,
+   "charts": [
+    "Netflix CA #4",
+    "Netflix US #1"
+   ],
+   "source": "Netflix",
+   "rank": 4
+  },
+  {
+   "title": "I Play Rocky",
+   "year": "2026",
+   "kind": "movie",
+   "points": 13.0,
+   "score": null,
+   "charts": [
+    "Apple TV CA #4",
+    "Apple TV US #1"
+   ],
+   "source": "Apple TV",
+   "rank": 4
+  },
+  {
+   "title": "The Six Million Dollar Man",
    "year": null,
    "kind": "series",
-   "points": 13.4,
-   "score": 76,
+   "points": 12.9,
+   "score": 71,
    "charts": [
     "Apple TV CA #4",
     "Apple TV US #3"
@@ -903,30 +938,17 @@
    "rank": 4
   },
   {
-   "title": "The Trials of Karen Read",
+   "title": "In a Holidaze",
    "year": null,
-   "kind": "series",
-   "points": 13.2,
+   "kind": "movie",
+   "points": 12.2,
    "score": null,
    "charts": [
-    "Netflix CA #2",
+    "Netflix CA #3",
     "Netflix US #4"
    ],
    "source": "Netflix",
-   "rank": 2
-  },
-  {
-   "title": "Resident Evil",
-   "year": "2026",
-   "kind": "movie",
-   "points": 12.6,
-   "score": null,
-   "charts": [
-    "Apple TV CA #2",
-    "Apple TV US #5"
-   ],
-   "source": "Apple TV",
-   "rank": 2
+   "rank": 3
   },
   {
    "title": "Crime in Progress",
@@ -953,56 +975,28 @@
    "rank": 1
   },
   {
-   "title": "The Sopranos",
+   "title": "Roofman",
    "year": null,
-   "kind": "series",
-   "points": 11.0,
-   "score": 92,
-   "charts": [
-    "Apple TV CA #5",
-    "Apple TV US #8"
-   ],
-   "source": "Apple TV",
-   "rank": 5
-  },
-  {
-   "title": "Wildwood",
-   "year": "2026",
    "kind": "movie",
-   "points": 10.6,
-   "score": 88,
+   "points": 9.6,
+   "score": 66,
    "charts": [
-    "Apple TV CA #7",
-    "Apple TV US #6",
-    "Simkl #10"
+    "Netflix CA #2"
    ],
-   "source": "Apple TV",
-   "rank": 7
+   "source": "Netflix",
+   "rank": 2
   },
   {
-   "title": "The Good Place",
-   "year": null,
-   "kind": "series",
-   "points": 10.2,
-   "score": 82,
+   "title": "Dune",
+   "year": "2021",
+   "kind": "movie",
+   "points": 9.4,
+   "score": 74,
    "charts": [
     "Apple TV CA #3"
    ],
    "source": "Apple TV",
    "rank": 3
-  },
-  {
-   "title": "Salish's 12 Games of Christmas",
-   "year": null,
-   "kind": "series",
-   "points": 10.0,
-   "score": null,
-   "charts": [
-    "Netflix CA #4",
-    "Netflix US #6"
-   ],
-   "source": "Netflix",
-   "rank": 4
   },
   {
    "title": "Tulsa King",
@@ -1017,92 +1011,67 @@
    "rank": 2
   },
   {
-   "title": "All for Christmas",
-   "year": null,
-   "kind": "movie",
-   "points": 8.8,
-   "score": null,
-   "charts": [
-    "Netflix CA #4",
-    "Netflix US #8"
-   ],
-   "source": "Netflix",
-   "rank": 4
-  },
-  {
-   "title": "NCIS: Los Angeles",
-   "year": null,
-   "kind": "series",
-   "points": 8.8,
-   "score": 68,
-   "charts": [
-    "Apple TV CA #6",
-    "Apple TV US #6"
-   ],
-   "source": "Apple TV",
-   "rank": 6
-  },
-  {
-   "title": "Flight Risk",
-   "year": null,
-   "kind": "movie",
-   "points": 8.0,
-   "score": 38,
-   "charts": [
-    "Netflix CA #3"
-   ],
-   "source": "Netflix",
-   "rank": 3
-  },
-  {
-   "title": "Heart of the Beast",
+   "title": "Clayface",
    "year": "2026",
    "kind": "movie",
-   "points": 8.0,
-   "score": 66,
+   "points": 8.6,
+   "score": 58,
    "charts": [
-    "Apple TV CA #6",
-    "Apple TV US #7"
+    "Apple TV US #10",
+    "Simkl #1"
    ],
-   "source": "Apple TV",
-   "rank": 6
+   "source": "Apple TV US",
+   "rank": 10
   },
   {
-   "title": "Danny Go!",
+   "title": "Raw",
    "year": null,
    "kind": "series",
-   "points": 7.7,
-   "score": 83,
+   "points": 8.6,
+   "score": 72,
    "charts": [
-    "Netflix CA #8",
+    "Netflix CA #6",
     "Netflix US #7"
    ],
    "source": "Netflix",
-   "rank": 8
+   "rank": 6
   },
   {
-   "title": "The Mosquito Bowl",
+   "title": "From",
    "year": null,
-   "kind": "movie",
-   "points": 7.6,
-   "score": null,
+   "kind": "series",
+   "points": 8.5,
+   "score": 77,
    "charts": [
     "Netflix CA #7",
-    "Netflix US #5"
+    "Apple TV CA #10",
+    "Apple TV US #8"
    ],
    "source": "Netflix",
    "rank": 7
   },
   {
-   "title": "Dune",
+   "title": "Only Murders in the Building",
    "year": "2021",
-   "kind": "movie",
-   "points": 7.4,
-   "score": 74,
+   "kind": "series",
+   "points": 7.6,
+   "score": 80,
    "charts": [
-    "Apple TV CA #5"
+    "Simkl #4"
    ],
-   "source": "Apple TV",
+   "source": "Simkl",
+   "rank": 4
+  },
+  {
+   "title": "Wildwood",
+   "year": "2026",
+   "kind": "movie",
+   "points": 7.6,
+   "score": 88,
+   "charts": [
+    "Simkl #5"
+   ],
+   "source": "Simkl",
    "rank": 5
   },
   {
@@ -1118,11 +1087,11 @@
    "rank": 3
   },
   {
-   "title": "The Man with the Bag",
+   "title": "How to Rob a Bank",
    "year": "2026",
    "kind": "movie",
    "points": 7.2,
-   "score": 44,
+   "score": null,
    "charts": [
     "Simkl #2"
    ],
@@ -1130,28 +1099,17 @@
    "rank": 2
   },
   {
-   "title": "Nocturne",
-   "year": "2026",
-   "kind": "series",
-   "points": 7.0,
-   "score": 74,
-   "charts": [
-    "Simkl #4"
-   ],
-   "source": "Simkl",
-   "rank": 4
-  },
-  {
-   "title": "The Hunting Wives",
+   "title": "Danny Go!",
    "year": null,
    "kind": "series",
-   "points": 6.8,
-   "score": 68,
+   "points": 7.1,
+   "score": 83,
    "charts": [
-    "Netflix US #1"
+    "Netflix CA #8",
+    "Netflix US #8"
    ],
-   "source": "Netflix US",
-   "rank": 1
+   "source": "Netflix",
+   "rank": 8
   },
   {
    "title": "Mission: Impossible - The Final Reckoning",
@@ -1166,23 +1124,24 @@
    "rank": 5
   },
   {
-   "title": "The Super Mario Galaxy Movie",
-   "year": null,
+   "title": "Batman: Knightfall Part 2: Knightquest",
+   "year": "2026",
    "kind": "movie",
-   "points": 6.0,
-   "score": 37,
+   "points": 6.6,
+   "score": null,
    "charts": [
-    "Netflix US #1"
+    "Apple TV CA #8",
+    "Apple TV US #5"
    ],
-   "source": "Netflix US",
-   "rank": 1
+   "source": "Apple TV",
+   "rank": 8
   },
   {
-   "title": "Tracker",
-   "year": "2024",
+   "title": "Nocturne",
+   "year": "2026",
    "kind": "series",
-   "points": 6.0,
-   "score": 72,
+   "points": 6.2,
+   "score": 74,
    "charts": [
     "Simkl #5"
    ],
@@ -1190,84 +1149,182 @@
    "rank": 5
   },
   {
-   "title": "China Beach",
-   "year": null,
+   "title": "Scrubs",
+   "year": "2026",
    "kind": "series",
-   "points": 5.8,
+   "points": 6.2,
    "score": 82,
    "charts": [
-    "Apple TV US #5"
+    "Simkl #6"
    ],
-   "source": "Apple TV US",
+   "source": "Simkl",
+   "rank": 6
+  },
+  {
+   "title": "C.B. Strike: The Running Grave",
+   "year": null,
+   "kind": "series",
+   "points": 6.0,
+   "score": null,
+   "charts": [
+    "Apple TV CA #5"
+   ],
+   "source": "Apple TV",
    "rank": 5
   },
   {
-   "title": "Star Trek: Strange New Worlds",
+   "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
    "year": null,
    "kind": "series",
-   "points": 5.8,
-   "score": 82,
+   "points": 6.0,
+   "score": null,
    "charts": [
-    "Apple TV CA #8",
-    "Apple TV US #10"
+    "Netflix CA #5"
+   ],
+   "source": "Netflix",
+   "rank": 5
+  },
+  {
+   "title": "Paper Tiger",
+   "year": "2026",
+   "kind": "movie",
+   "points": 5.9,
+   "score": 79,
+   "charts": [
+    "Apple TV CA #10",
+    "Apple TV US #6"
    ],
    "source": "Apple TV",
-   "rank": 8
+   "rank": 10
   },
   {
-   "title": "Selling Sunset",
+   "title": "Ted",
    "year": null,
    "kind": "series",
-   "points": 5.5,
-   "score": 65,
+   "points": 5.9,
+   "score": 79,
    "charts": [
-    "Netflix CA #6"
+    "Apple TV CA #7"
    ],
-   "source": "Netflix",
-   "rank": 6
+   "source": "Apple TV",
+   "rank": 7
   },
   {
-   "title": "Buffy The Vampire Slayer, Complete Series",
+   "title": "Resident Evil",
+   "year": "2026",
+   "kind": "movie",
+   "points": 5.8,
+   "score": null,
+   "charts": [
+    "Apple TV CA #7",
+    "Apple TV US #8"
+   ],
+   "source": "Apple TV",
+   "rank": 7
+  },
+  {
+   "title": "The Hunting Wives",
    "year": null,
    "kind": "series",
-   "points": 5.4,
-   "score": null,
+   "points": 5.6,
+   "score": 68,
    "charts": [
-    "Apple TV US #2"
-   ],
-   "source": "Apple TV US",
-   "rank": 2
-  },
-  {
-   "title": "Guarding Stars",
-   "year": null,
-   "kind": "movie",
-   "points": 5.0,
-   "score": null,
-   "charts": [
-    "Netflix CA #6"
-   ],
-   "source": "Netflix",
-   "rank": 6
-  },
-  {
-   "title": "The Peanuts Movie",
-   "year": null,
-   "kind": "movie",
-   "points": 4.9,
-   "score": 67,
-   "charts": [
-    "Netflix US #4"
+    "Netflix US #3"
    ],
    "source": "Netflix US",
+   "rank": 3
+  },
+  {
+   "title": "The Man with the Bag",
+   "year": "2026",
+   "kind": "movie",
+   "points": 5.6,
+   "score": 44,
+   "charts": [
+    "Simkl #4"
+   ],
+   "source": "Simkl",
    "rank": 4
   },
   {
-   "title": "Collect & Praise",
+   "title": "Modern Family",
    "year": null,
    "kind": "series",
-   "points": 4.8,
+   "points": 5.5,
+   "score": 85,
+   "charts": [
+    "Apple TV US #6"
+   ],
+   "source": "Apple TV US",
+   "rank": 6
+  },
+  {
+   "title": "Abbott Elementary",
+   "year": "2021",
+   "kind": "series",
+   "points": 5.4,
+   "score": 82,
+   "charts": [
+    "Simkl #7"
+   ],
+   "source": "Simkl",
+   "rank": 7
+  },
+  {
+   "title": "30 Rock, Seasons 1-7 Collection",
+   "year": null,
+   "kind": "series",
+   "points": 5.0,
    "score": null,
+   "charts": [
+    "Apple TV CA #6"
+   ],
+   "source": "Apple TV",
+   "rank": 6
+  },
+  {
+   "title": "Daddy's Home 2",
+   "year": null,
+   "kind": "movie",
+   "points": 5.0,
+   "score": 30,
+   "charts": [
+    "Netflix CA #6"
+   ],
+   "source": "Netflix",
+   "rank": 6
+  },
+  {
+   "title": "Heart of the Beast",
+   "year": "2026",
+   "kind": "movie",
+   "points": 5.0,
+   "score": 66,
+   "charts": [
+    "Apple TV CA #9",
+    "Apple TV US #7"
+   ],
+   "source": "Apple TV",
+   "rank": 9
+  },
+  {
+   "title": "The Pitt",
+   "year": null,
+   "kind": "series",
+   "points": 4.9,
+   "score": 89,
+   "charts": [
+    "Apple TV CA #9"
+   ],
+   "source": "Apple TV",
+   "rank": 9
+  },
+  {
+   "title": "Gifted",
+   "year": null,
+   "kind": "movie",
+   "points": 4.8,
+   "score": 60,
    "charts": [
     "Netflix US #3"
    ],
@@ -1287,56 +1344,31 @@
    "rank": 7
   },
   {
-   "title": "The Lord of the Rings: The Rings of Power",
-   "year": "2022",
+   "title": "Will & Grace",
+   "year": null,
    "kind": "series",
-   "points": 4.8,
-   "score": 68,
+   "points": 4.4,
+   "score": 74,
    "charts": [
-    "Simkl #6"
+    "Apple TV CA #8"
    ],
-   "source": "Simkl",
-   "rank": 6
-  },
-  {
-   "title": "Whalefall",
-   "year": "2026",
-   "kind": "movie",
-   "points": 4.8,
-   "score": null,
-   "charts": [
-    "Simkl #5"
-   ],
-   "source": "Simkl",
-   "rank": 5
-  },
-  {
-   "title": "Scrubs",
-   "year": "2026",
-   "kind": "series",
-   "points": 4.6,
-   "score": 82,
-   "charts": [
-    "Simkl #8"
-   ],
-   "source": "Simkl",
+   "source": "Apple TV",
    "rank": 8
   },
   {
-   "title": "Street Fighter",
-   "year": "2026",
+   "title": "The Peanuts Movie",
+   "year": null,
    "kind": "movie",
-   "points": 4.6,
-   "score": 46,
+   "points": 4.3,
+   "score": 67,
    "charts": [
-    "Apple TV US #10",
-    "Simkl #6"
+    "Netflix US #5"
    ],
-   "source": "Apple TV US",
-   "rank": 10
+   "source": "Netflix US",
+   "rank": 5
   },
   {
-   "title": "The Chosen, Seasons 1-5",
+   "title": "Buffy The Vampire Slayer, Complete Series",
    "year": null,
    "kind": "series",
    "points": 4.2,
@@ -1348,11 +1380,35 @@
    "rank": 4
   },
   {
-   "title": "World War II: Behind Enemy Lines",
+   "title": "Lanterns",
+   "year": null,
+   "kind": "series",
+   "points": 4.2,
+   "score": 78,
+   "charts": [
+    "Apple TV US #7"
+   ],
+   "source": "Apple TV US",
+   "rank": 7
+  },
+  {
+   "title": "Friends",
    "year": null,
    "kind": "series",
    "points": 4.0,
-   "score": null,
+   "score": 88,
+   "charts": [
+    "Apple TV US #9"
+   ],
+   "source": "Apple TV US",
+   "rank": 9
+  },
+  {
+   "title": "Last Holiday",
+   "year": null,
+   "kind": "movie",
+   "points": 4.0,
+   "score": 52,
    "charts": [
     "Netflix CA #7"
    ],
@@ -1360,95 +1416,47 @@
    "rank": 7
   },
   {
-   "title": "Dune: Part Two",
+   "title": "Miami Vice, The Season 1-5 Collection",
+   "year": null,
+   "kind": "series",
+   "points": 3.6,
+   "score": null,
+   "charts": [
+    "Apple TV US #5"
+   ],
+   "source": "Apple TV US",
+   "rank": 5
+  },
+  {
+   "title": "Georgie & Mandy's First Marriage",
    "year": "2024",
-   "kind": "movie",
-   "points": 3.9,
-   "score": 79,
-   "charts": [
-    "Apple TV CA #9"
-   ],
-   "source": "Apple TV",
-   "rank": 9
-  },
-  {
-   "title": "Only Murders in the Building",
-   "year": "2021",
    "kind": "series",
-   "points": 3.6,
-   "score": 80,
+   "points": 3.5,
+   "score": 71,
    "charts": [
-    "Simkl #9"
+    "Simkl #8"
    ],
    "source": "Simkl",
-   "rank": 9
-  },
-  {
-   "title": "Steps",
-   "year": null,
-   "kind": "movie",
-   "points": 3.6,
-   "score": null,
-   "charts": [
-    "Netflix CA #8",
-    "Netflix US #10"
-   ],
-   "source": "Netflix",
    "rank": 8
   },
   {
-   "title": "Marshals",
-   "year": "2026",
-   "kind": "series",
-   "points": 3.4,
-   "score": 62,
-   "charts": [
-    "Simkl #7"
-   ],
-   "source": "Simkl",
-   "rank": 7
-  },
-  {
-   "title": "Naza",
-   "year": "2026",
-   "kind": "movie",
-   "points": 3.4,
-   "score": 94,
-   "charts": [],
-   "source": "Critics",
-   "rank": 1
-  },
-  {
-   "title": "The Body",
+   "title": "WWE SmackDown",
    "year": null,
    "kind": "series",
-   "points": 3.2,
-   "score": null,
+   "points": 3.3,
+   "score": 73,
    "charts": [
-    "Netflix CA #9",
-    "Netflix US #9"
+    "Netflix CA #9"
    ],
    "source": "Netflix",
    "rank": 9
   },
   {
-   "title": "Raw",
+   "title": "Collect & Praise",
    "year": null,
    "kind": "series",
    "points": 3.0,
-   "score": 72,
-   "charts": [
-    "Netflix US #8"
-   ],
-   "source": "Netflix US",
-   "rank": 8
-  },
-  {
-   "title": "The Kitchen",
-   "year": null,
-   "kind": "movie",
-   "points": 3.0,
-   "score": 35,
+   "score": null,
    "charts": [
     "Netflix US #6"
    ],
@@ -1456,52 +1464,52 @@
    "rank": 6
   },
   {
-   "title": "Mouse",
-   "year": "2026",
+   "title": "The Secret Life of Pets 2",
+   "year": null,
    "kind": "movie",
-   "points": 2.8,
-   "score": 88,
-   "charts": [],
-   "source": "Critics",
-   "rank": 1
-  },
-  {
-   "title": "Coyote vs. Acme",
-   "year": "2026",
-   "kind": "movie",
-   "points": 2.7,
-   "score": 77,
+   "points": 3.0,
+   "score": 55,
    "charts": [
-    "Apple TV CA #10"
+    "Netflix CA #8"
    ],
-   "source": "Apple TV",
-   "rank": 10
+   "source": "Netflix",
+   "rank": 8
   },
   {
-   "title": "Club Kid",
-   "year": "2026",
+   "title": "The Super Mario Galaxy Movie",
+   "year": null,
    "kind": "movie",
-   "points": 2.4,
-   "score": 84,
-   "charts": [],
-   "source": "Critics",
-   "rank": 1
-  },
-  {
-   "title": "How to Rob a Bank",
-   "year": "2026",
-   "kind": "movie",
-   "points": 2.4,
-   "score": null,
+   "points": 3.0,
+   "score": 37,
    "charts": [
-    "Simkl #8"
+    "Netflix US #6"
+   ],
+   "source": "Netflix US",
+   "rank": 6
+  },
+  {
+   "title": "Stick",
+   "year": "2025",
+   "kind": "series",
+   "points": 2.9,
+   "score": 73,
+   "charts": [
+    "Simkl #9"
    ],
    "source": "Simkl",
-   "rank": 8
+   "rank": 9
   }
  ],
  "netflix": {
   "movies": [
+   {
+    "title": "Bad Day",
+    "year": null
+   },
+   {
+    "title": "Roofman",
+    "year": null
+   },
    {
     "title": "In a Holidaze",
     "year": null
@@ -1511,15 +1519,19 @@
     "year": null
    },
    {
-    "title": "Flight Risk",
-    "year": null
-   },
-   {
-    "title": "All for Christmas",
-    "year": null
-   },
-   {
     "title": "Mission: Impossible - The Final Reckoning",
+    "year": null
+   },
+   {
+    "title": "Daddy's Home 2",
+    "year": null
+   },
+   {
+    "title": "Last Holiday",
+    "year": null
+   },
+   {
+    "title": "The Secret Life of Pets 2",
     "year": null
    },
    {
@@ -1527,23 +1539,11 @@
     "year": null
    },
    {
-    "title": "The Mosquito Bowl",
+    "title": "Edge of Winter",
     "year": null
    },
    {
-    "title": "Steps",
-    "year": null
-   },
-   {
-    "title": "Panama",
-    "year": null
-   },
-   {
-    "title": "The Hunchback, Soul of Paris",
-    "year": null
-   },
-   {
-    "title": "The Super Mario Galaxy Movie",
+    "title": "Gifted",
     "year": null
    },
    {
@@ -1551,7 +1551,7 @@
     "year": null
    },
    {
-    "title": "The Kitchen",
+    "title": "The Super Mario Galaxy Movie",
     "year": null
    },
    {
@@ -1559,27 +1559,27 @@
     "year": null
    },
    {
-    "title": "The Good Liar",
+    "title": "The Kitchen",
     "year": null
    },
    {
-    "title": "Spider-Man: Brand New Day",
+    "title": "The Secret Life of Bees",
     "year": null
    },
    {
-    "title": "Rio",
+    "title": "Shrek 2",
     "year": null
    },
    {
-    "title": "Rio 2",
+    "title": "Steps",
     "year": null
    },
    {
-    "title": "Real Steel",
+    "title": "Nobody",
     "year": null
    },
    {
-    "title": "The Child",
+    "title": "Proxies",
     "year": null
    },
    {
@@ -1587,15 +1587,11 @@
     "year": null
    },
    {
-    "title": "Drishyam: The Conclusion",
+    "title": "Permafrost",
     "year": null
    },
    {
-    "title": "Ādarsha Kutumbam House No: 47-AK47",
-    "year": null
-   },
-   {
-    "title": "The Christmas Switch",
+    "title": "The Hunchback, Soul of Paris",
     "year": null
    },
    {
@@ -1603,37 +1599,29 @@
     "year": null
    },
    {
-    "title": "Never Surrender",
+    "title": "Hope",
     "year": null
    },
    {
-    "title": "Vitoria",
+    "title": "The Christmas Switch",
     "year": null
    },
    {
-    "title": "Hanuman Ansh",
+    "title": "Prahaar - The Nikam Story",
+    "year": null
+   },
+   {
+    "title": "John Doe",
+    "year": null
+   },
+   {
+    "title": "Drishyam: The Conclusion",
     "year": null
    }
   ],
   "shows": [
    {
-    "title": "Trinity",
-    "year": null
-   },
-   {
-    "title": "The Trials of Karen Read",
-    "year": null
-   },
-   {
-    "title": "Pride and Prejudice",
-    "year": null
-   },
-   {
-    "title": "Salish's 12 Games of Christmas",
-    "year": null
-   },
-   {
-    "title": "From",
+    "title": "The Murder of JonBenét Ramsey",
     "year": null
    },
    {
@@ -1641,7 +1629,23 @@
     "year": null
    },
    {
-    "title": "World War II: Behind Enemy Lines",
+    "title": "Trinity",
+    "year": null
+   },
+   {
+    "title": "Pride and Prejudice",
+    "year": null
+   },
+   {
+    "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
+    "year": null
+   },
+   {
+    "title": "Raw",
+    "year": null
+   },
+   {
+    "title": "From",
     "year": null
    },
    {
@@ -1649,7 +1653,7 @@
     "year": null
    },
    {
-    "title": "The Body",
+    "title": "WWE SmackDown",
     "year": null
    },
    {
@@ -1661,15 +1665,35 @@
     "year": null
    },
    {
-    "title": "Raw",
+    "title": "2 Broke Girls",
     "year": null
    },
    {
-    "title": "Toos: The Van der Valk Kidnapping",
+    "title": "The Body",
     "year": null
    },
    {
-    "title": "Fool Night",
+    "title": "Grifters",
+    "year": null
+   },
+   {
+    "title": "The December Breeze",
+    "year": null
+   },
+   {
+    "title": "The Riot",
+    "year": null
+   },
+   {
+    "title": "Gift",
+    "year": null
+   },
+   {
+    "title": "O Saathi Re: The Shape of Desire",
+    "year": null
+   },
+   {
+    "title": "Tantara",
     "year": null
    },
    {
@@ -1677,36 +1701,25 @@
     "year": null
    },
    {
-    "title": "Always on Call",
-    "year": null
-   },
-   {
-    "title": "100 Days of Deception",
-    "year": null
-   },
-   {
-    "title": "Stranded with my Mother-in-Law",
-    "year": null
-   },
-   {
-    "title": "The Empress",
-    "year": null
-   },
-   {
-    "title": "The Blue Road",
-    "year": null
-   },
-   {
     "title": "Alicia's Law",
     "year": null
    },
    {
-    "title": "Lupin",
+    "title": "Fool Night",
+    "year": null
+   },
+   {
+    "title": "Toos: The Van der Valk Kidnapping",
     "year": null
    }
   ]
  },
  "ranked": [
+  {
+   "title": "Bad Day",
+   "year": "2026",
+   "kind": "movie"
+  },
   {
    "title": "You Can See Everything",
    "year": "2026",
@@ -1718,19 +1731,9 @@
    "kind": "movie"
   },
   {
-   "title": "In a Holidaze",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Pride and Prejudice",
+   "title": "The Murder of JonBenét Ramsey",
    "year": "2026",
    "kind": "series"
-  },
-  {
-   "title": "Spider-Man: Brand New Day",
-   "year": "2026",
-   "kind": "movie"
   },
   {
    "title": "From",
@@ -1743,7 +1746,52 @@
    "kind": "series"
   },
   {
+   "title": "In a Holidaze",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Spider-Man: Brand New Day",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Pride and Prejudice",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Dune: Part Two",
+   "year": "2024",
+   "kind": "movie"
+  },
+  {
+   "title": "Dr. Seuss' The Grinch",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "Silicon Valley",
+   "year": null,
+   "kind": "series"
+  },
+  {
    "title": "Clayface",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Selling Sunset",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Dune",
+   "year": "2021",
+   "kind": "movie"
+  },
+  {
+   "title": "Wildwood",
    "year": "2026",
    "kind": "movie"
   },
@@ -1753,77 +1801,17 @@
    "kind": "movie"
   },
   {
-   "title": "Dr. Seuss' The Grinch",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "The Wire",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Mosquito Bowl",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "The Body",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Wildwood",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "The Trials of Karen Read",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Hunting Wives",
-   "year": "2025",
-   "kind": "series"
-  },
-  {
    "title": "Heart of the Beast",
    "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "Steps",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Salish's 12 Games of Christmas",
+   "title": "Las Vegas",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Street Fighter",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Dune",
-   "year": "2021",
-   "kind": "movie"
-  },
-  {
-   "title": "Guarding Stars",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "The Sopranos",
-   "year": "1999",
-   "kind": "series"
-  },
-  {
-   "title": "Ballers",
+   "title": "Raw",
    "year": null,
    "kind": "series"
   },
@@ -1833,27 +1821,47 @@
    "kind": "series"
   },
   {
-   "title": "Dune: Part Two",
-   "year": "2024",
-   "kind": "movie"
-  },
-  {
-   "title": "MobLand",
-   "year": "2025",
-   "kind": "series"
-  },
-  {
-   "title": "The Hunchback, Soul of Paris",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Crime in Progress",
+   "title": "The Six Million Dollar Man",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Whalefall",
+   "title": "I Play Rocky",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Guarding Stars",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Hunting Wives",
+   "year": "2025",
+   "kind": "series"
+  },
+  {
+   "title": "Friends",
+   "year": "1994",
+   "kind": "series"
+  },
+  {
+   "title": "How to Rob a Bank",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Tulsa King",
+   "year": "2022",
+   "kind": "series"
+  },
+  {
+   "title": "Street Fighter",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Batman: Knightfall Part 2: Knightquest",
    "year": "2026",
    "kind": "movie"
   },
@@ -1863,24 +1871,19 @@
    "kind": "series"
   },
   {
-   "title": "Tulsa King",
-   "year": "2022",
-   "kind": "series"
-  },
-  {
-   "title": "NCIS: Los Angeles",
+   "title": "Crime in Progress",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Star Trek: Strange New Worlds",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "All for Christmas",
-   "year": null,
+   "title": "Paper Tiger",
+   "year": "2026",
    "kind": "movie"
+  },
+  {
+   "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
+   "year": null,
+   "kind": "series"
   },
   {
    "title": "Home Alone",
@@ -1888,23 +1891,8 @@
    "kind": "movie"
   },
   {
-   "title": "The Super Mario Galaxy Movie",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "Coyote vs. Acme",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "How to Rob a Bank",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "The Good Place",
-   "year": null,
+   "title": "Game of Thrones",
+   "year": "2011",
    "kind": "series"
   },
   {
@@ -1913,88 +1901,8 @@
    "kind": "series"
   },
   {
-   "title": "World War II: Behind Enemy Lines",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Nocturne",
+   "title": "Proxies",
    "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "The Lord of the Rings: The Rings of Power",
-   "year": "2022",
-   "kind": "series"
-  },
-  {
-   "title": "Verity",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "The Man with the Bag",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Primetime",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Tracker",
-   "year": "2024",
-   "kind": "series"
-  },
-  {
-   "title": "Georgie & Mandy's First Marriage",
-   "year": "2024",
-   "kind": "series"
-  },
-  {
-   "title": "Scrubs",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Wicker",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Flight Risk",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "Marshals",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Grey’s Anatomy",
-   "year": "2005",
-   "kind": "series"
-  },
-  {
-   "title": "South Park",
-   "year": "1997",
-   "kind": "series"
-  },
-  {
-   "title": "Abbott Elementary",
-   "year": "2021",
-   "kind": "series"
-  },
-  {
-   "title": "The Rockford Files",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Mission: Impossible - The Final Reckoning",
-   "year": null,
    "kind": "movie"
   },
   {
@@ -2003,9 +1911,239 @@
    "kind": "series"
   },
   {
+   "title": "Roofman",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "Shrek",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "The Big Bang Theory",
+   "year": "2007",
+   "kind": "series"
+  },
+  {
+   "title": "Scrubs",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Nocturne",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "The Pitt",
+   "year": "2025",
+   "kind": "series"
+  },
+  {
+   "title": "Whalefall",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "MobLand",
+   "year": "2025",
+   "kind": "series"
+  },
+  {
+   "title": "Gifted",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "Ted",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Abbott Elementary",
+   "year": "2021",
+   "kind": "series"
+  },
+  {
+   "title": "Miami Vice, The Season 1-5 Collection",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Man with the Bag",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Lord of the Rings: The Rings of Power",
+   "year": "2022",
+   "kind": "series"
+  },
+  {
+   "title": "The Body",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Lanterns",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Home Alone 2: Lost In New York",
+   "year": "1992",
+   "kind": "movie"
+  },
+  {
+   "title": "The Peanuts Movie",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "Rick and Morty",
+   "year": "2013",
+   "kind": "series"
+  },
+  {
+   "title": "C.B. Strike: The Running Grave",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Steps",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Modern Family",
+   "year": "2009",
+   "kind": "series"
+  },
+  {
+   "title": "Mission: Impossible - The Final Reckoning",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "Primetime",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Sopranos",
+   "year": "1999",
+   "kind": "series"
+  },
+  {
+   "title": "30 Rock, Seasons 1-7 Collection",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Supernatural",
+   "year": "2005",
+   "kind": "series"
+  },
+  {
+   "title": "Daddy's Home 2",
+   "year": "2017",
+   "kind": "movie"
+  },
+  {
+   "title": "Georgie & Mandy's First Marriage",
+   "year": "2024",
+   "kind": "series"
+  },
+  {
+   "title": "Verity",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Will & Grace",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Super Mario Galaxy Movie",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "South Park",
+   "year": "1997",
+   "kind": "series"
+  },
+  {
+   "title": "Stick",
+   "year": "2025",
+   "kind": "series"
+  },
+  {
+   "title": "Hope",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Mr. Robot",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Ghosts (US)",
+   "year": "2021",
+   "kind": "series"
+  },
+  {
+   "title": "Wicker",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "WWE SmackDown",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Fall Guy",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Tracker",
+   "year": "2024",
+   "kind": "series"
+  },
+  {
+   "title": "The Simpsons",
+   "year": "1989",
+   "kind": "series"
+  },
+  {
+   "title": "Coyote vs. Acme",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Bad Monkey",
+   "year": "2024",
+   "kind": "series"
+  },
+  {
    "title": "Elf",
    "year": "2003",
    "kind": "movie"
+  },
+  {
+   "title": "The Gilded Age",
+   "year": "2022",
+   "kind": "series"
+  },
+  {
+   "title": "Yellowjackets",
+   "year": "2021",
+   "kind": "series"
   },
   {
    "title": "VisionQuest",
@@ -2018,34 +2156,14 @@
    "kind": "movie"
   },
   {
-   "title": "Ducktales (Original)",
+   "title": "Last Holiday",
    "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Gilded Age",
-   "year": "2022",
-   "kind": "series"
-  },
-  {
-   "title": "Home Alone 2: Lost In New York",
-   "year": "1992",
    "kind": "movie"
   },
   {
-   "title": "Breeder",
+   "title": "The Invite",
    "year": "2026",
    "kind": "movie"
-  },
-  {
-   "title": "Selling Sunset",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Lupin",
-   "year": "2021",
-   "kind": "series"
   },
   {
    "title": "Rudolph the Red-Nosed Reindeer",
@@ -2053,8 +2171,48 @@
    "kind": "movie"
   },
   {
-   "title": "The Simpsons",
-   "year": "1989",
+   "title": "The Hunchback, Soul of Paris",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Grifters",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Grey’s Anatomy",
+   "year": "2005",
+   "kind": "series"
+  },
+  {
+   "title": "The Secret Life of Pets 2",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "Permafrost",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The End of Oak Street",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Hunger Games",
+   "year": "2012",
+   "kind": "movie"
+  },
+  {
+   "title": "The Rainmaker",
+   "year": "2025",
+   "kind": "series"
+  },
+  {
+   "title": "Blade Runner 2099",
+   "year": "2026",
    "kind": "series"
   },
   {
@@ -2063,52 +2221,37 @@
    "kind": "series"
   },
   {
-   "title": "Law & Order: Special Victims Unit",
-   "year": "1999",
+   "title": "Chicago P.D.",
+   "year": "2014",
    "kind": "series"
   },
   {
-   "title": "The Social Reckoning",
-   "year": "2026",
+   "title": "FBI",
+   "year": "2018",
+   "kind": "series"
+  },
+  {
+   "title": "The Hunger Games: Catching Fire",
+   "year": "2013",
    "kind": "movie"
   },
   {
-   "title": "Blade Runner 2099",
-   "year": "2026",
-   "kind": "series"
+   "title": "Scene",
+   "year": null,
+   "kind": "movie"
   },
   {
-   "title": "The Rainmaker",
-   "year": "2025",
-   "kind": "series"
-  },
-  {
-   "title": "Yellowjackets",
-   "year": "2021",
-   "kind": "series"
-  },
-  {
-   "title": "China Beach",
+   "title": "The December Breeze",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "The Invite",
+   "title": "The Only Living Pickpocket in New York",
    "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "Stick",
-   "year": "2025",
-   "kind": "series"
-  },
-  {
-   "title": "The Dog Stars",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Miami Vice, The Season 1-5 Collection",
+   "title": "Star Trek: Strange New Worlds",
    "year": null,
    "kind": "series"
   },
@@ -2118,103 +2261,23 @@
    "kind": "series"
   },
   {
-   "title": "Shrek",
+   "title": "Edge of Winter",
    "year": null,
    "kind": "movie"
   },
   {
-   "title": "Rick and Morty",
-   "year": "2013",
-   "kind": "series"
-  },
-  {
-   "title": "Project Hail Mary",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Toos: The Van der Valk Kidnapping",
+   "title": "Suits",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Dollhouse",
-   "year": null,
+   "title": "The Mentalist",
+   "year": "2008",
    "kind": "series"
-  },
-  {
-   "title": "The Sheep Detectives",
-   "year": "2026",
-   "kind": "movie"
   },
   {
    "title": "The Chosen",
    "year": "2019",
-   "kind": "series"
-  },
-  {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "The Muppet Christmas Carol",
-   "year": "1992",
-   "kind": "movie"
-  },
-  {
-   "title": "Chicago Med",
-   "year": "2015",
-   "kind": "series"
-  },
-  {
-   "title": "Cupertino",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Panama",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "How the Grinch Stole Christmas: The Ultimate Edition",
-   "year": "2021",
-   "kind": "movie"
-  },
-  {
-   "title": "Buffy The Vampire Slayer, Complete Series",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Fool Night",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Child",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "Game of Thrones",
-   "year": "2011",
-   "kind": "series"
-  },
-  {
-   "title": "Bad Monkey",
-   "year": "2024",
-   "kind": "series"
-  },
-  {
-   "title": "The Peanuts Movie",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "Mr. Robot",
-   "year": null,
    "kind": "series"
   },
   {
@@ -2223,48 +2286,68 @@
    "kind": "series"
   },
   {
-   "title": "FBI",
+   "title": "Project Hail Mary",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Hunger Games: Mockingjay - Part 1",
+   "year": "2014",
+   "kind": "movie"
+  },
+  {
+   "title": "De Gaulle: Liberté (part 2) (Subtitled)",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Riot",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Breaking Bad",
+   "year": "2008",
+   "kind": "series"
+  },
+  {
+   "title": "Obsession",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Marshals",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Gravity Falls",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Hunger Games: Mockingjay - Part 2",
+   "year": "2016",
+   "kind": "movie"
+  },
+  {
+   "title": "How the Grinch Stole Christmas: The Ultimate Edition",
+   "year": "2021",
+   "kind": "movie"
+  },
+  {
+   "title": "The Rookie",
    "year": "2018",
    "kind": "series"
   },
   {
-   "title": "Pride & Prejudice",
-   "year": "2005",
-   "kind": "movie"
-  },
-  {
-   "title": "Catch-22",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Law & Order",
-   "year": "1990",
-   "kind": "series"
-  },
-  {
-   "title": "Suits",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Polar Express",
-   "year": "2004",
-   "kind": "movie"
-  },
-  {
-   "title": "Collect & Praise",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "HONEY TRAP",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Scene",
-   "year": null,
+   "title": "The Rivals of Amziah King",
+   "year": "2026",
    "kind": "movie"
   },
   {
@@ -2273,18 +2356,38 @@
    "kind": "series"
   },
   {
-   "title": "Violent Night",
+   "title": "Slow Horses",
    "year": "2022",
-   "kind": "movie"
-  },
-  {
-   "title": "Breaking Bad",
-   "year": "2008",
    "kind": "series"
   },
   {
-   "title": "Slow Horses",
-   "year": "2022",
+   "title": "Batman: Knightfall Part 1: Knightfall",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Gilmore Girls: A Year in the Life",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Shrek 2",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "The Last Kingdom",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Buffy The Vampire Slayer, Complete Series",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Gift",
+   "year": null,
    "kind": "series"
   },
   {
@@ -2293,74 +2396,39 @@
    "kind": "series"
   },
   {
+   "title": "Chicago Med",
+   "year": "2015",
+   "kind": "series"
+  },
+  {
+   "title": "American Horror Story",
+   "year": "2011",
+   "kind": "series"
+  },
+  {
    "title": "National Lampoon's Christmas Vacation",
    "year": "1989",
    "kind": "movie"
   },
   {
-   "title": "Taboo",
+   "title": "Justice League",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Chicago P.D.",
-   "year": "2014",
-   "kind": "series"
-  },
-  {
-   "title": "Lie to Me",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Raw",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Runner",
+   "title": "Breeder",
    "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "CIA",
-   "year": "2026",
+   "title": "The Office (US)",
+   "year": "2005",
    "kind": "series"
   },
   {
-   "title": "Gossip Girl (Original)",
+   "title": "The Rockford Files",
    "year": null,
    "kind": "series"
-  },
-  {
-   "title": "Reacher",
-   "year": "2022",
-   "kind": "series"
-  },
-  {
-   "title": "Dr. Seuss' How the Grinch Stole Christmas",
-   "year": "2000",
-   "kind": "movie"
-  },
-  {
-   "title": "Always on Call",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Drishyam: The Conclusion",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "The Chosen, Seasons 1-5",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Masters of the Universe",
-   "year": "2026",
-   "kind": "movie"
   },
   {
    "title": "12 12 12",
@@ -2373,188 +2441,23 @@
    "kind": "movie"
   },
   {
-   "title": "Seeking Persephone",
+   "title": "Joey",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "The Mentalist",
-   "year": "2008",
-   "kind": "series"
-  },
-  {
-   "title": "Way of the Warrior Kid",
-   "year": "2026",
+   "title": "The Polar Express",
+   "year": "2004",
    "kind": "movie"
   },
   {
-   "title": "Black Doves",
-   "year": "2024",
-   "kind": "series"
-  },
-  {
-   "title": "The Office (US)",
-   "year": "2005",
-   "kind": "series"
-  },
-  {
-   "title": "Gilmore Girls: A Year in the Life",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Heated Rivalry",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "100 Days of Deception",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Ādarsha Kutumbam House No: 47-AK47",
+   "title": "Nobody",
    "year": null,
    "kind": "movie"
   },
   {
-   "title": "The Gallerist",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Friends",
-   "year": "1994",
-   "kind": "series"
-  },
-  {
-   "title": "The Rockford Files TV Movies, The Complete TV Movie Collection",
+   "title": "O Saathi Re: The Shape of Desire",
    "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "9-1-1",
-   "year": "2018",
-   "kind": "series"
-  },
-  {
-   "title": "Silo",
-   "year": "2023",
-   "kind": "series"
-  },
-  {
-   "title": "The Institute",
-   "year": "2025",
-   "kind": "series"
-  },
-  {
-   "title": "It's Always Sunny in Philadelphia",
-   "year": "2005",
-   "kind": "series"
-  },
-  {
-   "title": "The Terminal List",
-   "year": "2022",
-   "kind": "series"
-  },
-  {
-   "title": "FX's A Christmas Carol",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Dexter",
-   "year": "2006",
-   "kind": "series"
-  },
-  {
-   "title": "NCIS: Origins",
-   "year": "2024",
-   "kind": "series"
-  },
-  {
-   "title": "Buddy",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Klara and the Sun",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "The Boys",
-   "year": "2019",
-   "kind": "series"
-  },
-  {
-   "title": "Obsession",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Stranded with my Mother-in-Law",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Christmas Switch",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "The Kitchen",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "The Magic Faraway Tree",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Never Surrender",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "The Lowdown",
-   "year": "2025",
-   "kind": "series"
-  },
-  {
-   "title": "Loki",
-   "year": "2021",
-   "kind": "series"
-  },
-  {
-   "title": "The Hunger Games",
-   "year": "2012",
-   "kind": "movie"
-  },
-  {
-   "title": "Modern Family",
-   "year": "2009",
-   "kind": "series"
-  },
-  {
-   "title": "The Hunger Games: Catching Fire",
-   "year": "2013",
-   "kind": "movie"
-  },
-  {
-   "title": "Ghosts (US)",
-   "year": "2021",
-   "kind": "series"
-  },
-  {
-   "title": "Better Call Saul",
-   "year": "2015",
-   "kind": "series"
-  },
-  {
-   "title": "The Diplomat",
-   "year": "2023",
    "kind": "series"
   },
   {
@@ -2563,14 +2466,144 @@
    "kind": "movie"
   },
   {
-   "title": "The Empress",
+   "title": "House of the Dragon",
+   "year": "2022",
+   "kind": "series"
+  },
+  {
+   "title": "Runner",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Dog Stars",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Dexter",
+   "year": "2006",
+   "kind": "series"
+  },
+  {
+   "title": "Knight Rider (Original)",
    "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "It's Always Sunny in Philadelphia",
+   "year": "2005",
+   "kind": "series"
+  },
+  {
+   "title": "9-1-1",
+   "year": "2018",
+   "kind": "series"
+  },
+  {
+   "title": "The Muppet Christmas Carol",
+   "year": "1992",
+   "kind": "movie"
+  },
+  {
+   "title": "The Hunger Games: The Ballad of Songbirds and Snakes",
+   "year": "2023",
+   "kind": "movie"
+  },
+  {
+   "title": "Black Doves",
+   "year": "2024",
+   "kind": "series"
+  },
+  {
+   "title": "NCIS: Origins",
+   "year": "2024",
+   "kind": "series"
+  },
+  {
+   "title": "2 Broke Girls",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Social Reckoning",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Heated Rivalry",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Collect & Praise",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Tantara",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Law & Order: Special Victims Unit",
+   "year": "1999",
+   "kind": "series"
+  },
+  {
+   "title": "Sheriff Country",
+   "year": "2025",
+   "kind": "series"
+  },
+  {
+   "title": "Silo",
+   "year": "2023",
+   "kind": "series"
+  },
+  {
+   "title": "Loki",
+   "year": "2021",
+   "kind": "series"
+  },
+  {
+   "title": "CIA",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Cupertino",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "The Wire",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Institute",
+   "year": "2025",
    "kind": "series"
   },
   {
    "title": "St. Denis Medical",
    "year": "2024",
    "kind": "series"
+  },
+  {
+   "title": "Better Call Saul",
+   "year": "2015",
+   "kind": "series"
+  },
+  {
+   "title": "HONEY TRAP",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Christmas Switch",
+   "year": null,
+   "kind": "movie"
   },
   {
    "title": "Family Guy",
@@ -2583,19 +2616,19 @@
    "kind": "series"
   },
   {
-   "title": "Red One",
+   "title": "Strike",
+   "year": "2017",
+   "kind": "series"
+  },
+  {
+   "title": "Thunderbolts*",
    "year": "2025",
    "kind": "movie"
   },
   {
-   "title": "The Pitt",
-   "year": "2025",
-   "kind": "series"
-  },
-  {
-   "title": "Mistletoe Murders",
-   "year": "2024",
-   "kind": "series"
+   "title": "The Year Without a Santa Claus",
+   "year": "1974",
+   "kind": "movie"
   },
   {
    "title": "NCIS: New York",
@@ -2603,67 +2636,37 @@
    "kind": "series"
   },
   {
-   "title": "The Santa Clause",
-   "year": "1994",
-   "kind": "movie"
-  },
-  {
-   "title": "Sweetpea",
-   "year": "2024",
+   "title": "The Boys",
+   "year": "2019",
    "kind": "series"
   },
   {
-   "title": "The End of Oak Street",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Hope",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Best Medicine",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Arthur Christmas",
-   "year": "2012",
-   "kind": "movie"
-  },
-  {
-   "title": "Twin Peaks",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Rio",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "The Blue Road",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "House of the Dragon",
+   "title": "The Terminal List",
    "year": "2022",
    "kind": "series"
   },
   {
-   "title": "Band of Brothers",
+   "title": "Violent Night",
+   "year": "2022",
+   "kind": "movie"
+  },
+  {
+   "title": "The Bionic Woman (Original)",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Forgotten Island",
-   "year": "2026",
-   "kind": "movie"
+   "title": "The Diplomat",
+   "year": "2023",
+   "kind": "series"
   },
   {
-   "title": "Will & Grace",
+   "title": "The Hogan Family",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Vice Principals",
    "year": null,
    "kind": "series"
   },
@@ -2673,13 +2676,73 @@
    "kind": "movie"
   },
   {
-   "title": "Dark Matter",
+   "title": "Sweetpea",
    "year": "2024",
    "kind": "series"
   },
   {
-   "title": "Clashing Through the Snow",
+   "title": "Seeking Persephone",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Reacher",
+   "year": "2022",
+   "kind": "series"
+  },
+  {
+   "title": "Lupin",
+   "year": "2021",
+   "kind": "series"
+  },
+  {
+   "title": "Best Medicine",
    "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Alicia's Law",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Prahaar - The Nikam Story",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "The Kitchen",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "Ken Russell’s the Devils",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Klara and the Sun",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Fire Country",
+   "year": "2022",
+   "kind": "series"
+  },
+  {
+   "title": "It's a Wonderful Life",
+   "year": "1947",
+   "kind": "movie"
+  },
+  {
+   "title": "Practical Magic 2",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Avengers: Endgame",
+   "year": "2019",
    "kind": "movie"
   },
   {
@@ -2688,7 +2751,92 @@
    "kind": "movie"
   },
   {
-   "title": "Better Off Ted",
+   "title": "The Fantastic 4: First Steps",
+   "year": "2025",
+   "kind": "movie"
+  },
+  {
+   "title": "The Huckleberry Hound Show",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Dark Matter",
+   "year": "2024",
+   "kind": "series"
+  },
+  {
+   "title": "Parks and Recreation",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Shetland",
+   "year": "2013",
+   "kind": "series"
+  },
+  {
+   "title": "Fool Night",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "John Doe",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "The Secret Life of Bees",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "The Santa Clause",
+   "year": "1994",
+   "kind": "movie"
+  },
+  {
+   "title": "Eternally Yours",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Mike Judge's Beavis and Butt-Head",
+   "year": "2022",
+   "kind": "series"
+  },
+  {
+   "title": "The Devil's Hour",
+   "year": "2022",
+   "kind": "series"
+  },
+  {
+   "title": "Nobody Wants This",
+   "year": "2024",
+   "kind": "series"
+  },
+  {
+   "title": "War",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Drishyam: The Conclusion",
+   "year": null,
+   "kind": "movie"
+  },
+  {
+   "title": "Toos: The Van der Valk Kidnapping",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Gallerist",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Taboo",
    "year": null,
    "kind": "series"
   },
@@ -2698,103 +2846,8 @@
    "kind": "series"
   },
   {
-   "title": "Sense and Sensibility",
+   "title": "The Mosquito Bowl",
    "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "C.B. Strike: Lethal White",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Alicia's Law",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Rio 2",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "The Curse of Oak Island",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Good Liar",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "The Last Kingdom",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Vitoria",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "Outlander: Blood of My Blood",
-   "year": "2025",
-   "kind": "series"
-  },
-  {
-   "title": "Eternally Yours",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Nobody Wants This",
-   "year": "2024",
-   "kind": "series"
-  },
-  {
-   "title": "Shetland",
-   "year": "2013",
-   "kind": "series"
-  },
-  {
-   "title": "Supernatural",
-   "year": "2005",
-   "kind": "series"
-  },
-  {
-   "title": "The Rookie",
-   "year": "2018",
-   "kind": "series"
-  },
-  {
-   "title": "Widow's Bay",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "CSI: NY",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Mike Judge's Beavis and Butt-Head",
-   "year": "2022",
-   "kind": "series"
-  },
-  {
-   "title": "War",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Hanuman Ansh",
-   "year": null,
-   "kind": "movie"
-  },
-  {
-   "title": "Real Steel",
-   "year": null,
    "kind": "movie"
   },
   {
@@ -2803,38 +2856,18 @@
    "kind": "series"
   },
   {
-   "title": "American Horror Story",
-   "year": "2011",
-   "kind": "series"
-  },
-  {
-   "title": "The Weight",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Strike",
-   "year": "2017",
-   "kind": "series"
-  },
-  {
-   "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-   "year": "2023",
-   "kind": "movie"
-  },
-  {
-   "title": "The Count of Monte Cristo",
+   "title": "The Office",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Fjord",
-   "year": "2026",
+   "title": "Arthur Christmas",
+   "year": "2012",
    "kind": "movie"
   },
   {
-   "title": "The Devil's Hour",
-   "year": "2022",
+   "title": "Bob's Burgers",
+   "year": "2011",
    "kind": "series"
   },
   {
@@ -2843,418 +2876,13 @@
    "kind": "series"
   },
   {
-   "title": "The Hunger Games: Mockingjay - Part 1",
-   "year": "2014",
-   "kind": "movie"
-  },
-  {
-   "title": "The Good Daughter",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Doc (US)",
-   "year": "2025",
-   "kind": "series"
-  },
-  {
-   "title": "Camp Lazlo!",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Illumination Presents: Dr. Seuss' The Grinch",
-   "year": "2018",
-   "kind": "movie"
-  },
-  {
-   "title": "M*A*S*H",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Stranger Things",
-   "year": "2016",
-   "kind": "series"
-  },
-  {
-   "title": "Lanterns",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Bob's Burgers",
-   "year": "2011",
-   "kind": "series"
-  },
-  {
-   "title": "The Big Bang Theory",
-   "year": "2007",
-   "kind": "series"
-  },
-  {
-   "title": "Scarface",
-   "year": "1983",
-   "kind": "movie"
-  },
-  {
-   "title": "Strike: The Ink Black Heart",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Fargo, Years 1-3",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Maxton Hall - The World Between Us",
-   "year": "2024",
-   "kind": "series"
-  },
-  {
-   "title": "The Hunger Games: Mockingjay - Part 2",
-   "year": "2015",
-   "kind": "movie"
-  },
-  {
-   "title": "Avengers: Endgame",
-   "year": "2019",
-   "kind": "movie"
-  },
-  {
-   "title": "CB Strike: Troubled Blood",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Practical Magic 2",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Brooklyn Nine-Nine",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Law & Order Toronto: Criminal Intent",
-   "year": "2024",
-   "kind": "series"
-  },
-  {
-   "title": "House of David",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Hunger Games: The Ballad of Songbirds and Snakes",
-   "year": "2023",
-   "kind": "movie"
-  },
-  {
-   "title": "The Wrecking Crew",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Will Trent",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Thunderbolts*",
-   "year": "2025",
-   "kind": "movie"
-  },
-  {
-   "title": "Avatar: Seven Havens",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "The Fantastic 4: First Steps",
-   "year": "2025",
-   "kind": "movie"
-  },
-  {
-   "title": "Frosty the Snowman",
-   "year": "2021",
-   "kind": "movie"
-  },
-  {
-   "title": "The History of Concrete",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Will & Grace (The Revival)",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Knight Rider (Original)",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Exorcist, Seasons 1-2",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "A Christmas Carol",
-   "year": "1984",
-   "kind": "movie"
-  },
-  {
-   "title": "Christmas With the Kranks",
-   "year": "2006",
-   "kind": "movie"
-  },
-  {
-   "title": "De Gaulle: Liberté (part 2) (Subtitled)",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "John Carpenter's Vampires",
-   "year": "2006",
-   "kind": "movie"
-  },
-  {
    "title": "Lioness",
    "year": "2023",
    "kind": "series"
   },
   {
-   "title": "Animal Control",
-   "year": "2023",
-   "kind": "series"
-  },
-  {
-   "title": "It's a Wonderful Life",
-   "year": "1947",
-   "kind": "movie"
-  },
-  {
-   "title": "Die Hard",
-   "year": "1988",
-   "kind": "movie"
-  },
-  {
-   "title": "The Fall and Rise of Reggie Dinkins",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Disclosure Day",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Lonesome Dove",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Avengers: Infinity War",
-   "year": "2018",
-   "kind": "movie"
-  },
-  {
-   "title": "Interstellar",
-   "year": "2014",
-   "kind": "movie"
-  },
-  {
-   "title": "Dune: Prophecy",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Remarried Empress",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Phony",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Sin City",
-   "year": "2005",
-   "kind": "movie"
-  },
-  {
-   "title": "Landman",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Fellow Travelers",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Backrooms",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Hell on Wheels",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Crystal Lake",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Paw Patrol: The Dino Movie",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Natural Born Killers",
-   "year": "1994",
-   "kind": "movie"
-  },
-  {
-   "title": "Doctor X: Mafia in White",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Drummer Boy",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "The Day of the Jackal",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "De Gaulle: Résistance (part 1) (Subtitled)",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Northern Exposure",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Holiday Baking Championship",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Kubo and the Two Strings",
-   "year": "2016",
-   "kind": "movie"
-  },
-  {
-   "title": "Blade Runner 2049",
-   "year": "2017",
-   "kind": "movie"
-  },
-  {
-   "title": "Deadpool & Wolverine",
-   "year": "2024",
-   "kind": "movie"
-  },
-  {
-   "title": "Nathan for You, Seasons 1-4",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Focker In-Law",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "X-Men",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas",
    "year": "2000",
-   "kind": "movie"
-  },
-  {
-   "title": "How the Grinch Stole Christmas",
-   "year": "2000",
-   "kind": "movie"
-  },
-  {
-   "title": "Twin Peaks, The Complete Original Series",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Sheriff Country",
-   "year": "2025",
-   "kind": "series"
-  },
-  {
-   "title": "Fire Country",
-   "year": "2022",
-   "kind": "series"
-  },
-  {
-   "title": "The Mary Tyler Moore Show",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Little Women",
-   "year": "2019",
-   "kind": "movie"
-  },
-  {
-   "title": "The Avengers",
-   "year": "2012",
-   "kind": "movie"
-  },
-  {
-   "title": "3000 Miles To Graceland",
-   "year": "2025",
-   "kind": "movie"
-  },
-  {
-   "title": "Shang-Chi and the Legend of the Ten Rings",
-   "year": "2021",
-   "kind": "movie"
-  },
-  {
-   "title": "Yaga",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Harry Potter and the Philosopher's Stone",
-   "year": "2001",
-   "kind": "movie"
-  },
-  {
-   "title": "Godzilla Minus One",
-   "year": "2023",
-   "kind": "movie"
-  },
-  {
-   "title": "The Lord of the Rings: The Fellowship of the Ring",
-   "year": "2001",
-   "kind": "movie"
-  },
-  {
-   "title": "Orgueil et préjugés",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Punch-Drunk Love",
-   "year": "2008",
    "kind": "movie"
   },
   {
@@ -3263,412 +2891,87 @@
    "kind": "movie"
   },
   {
-   "title": "Outlander",
-   "year": null,
+   "title": "Stranger Things",
+   "year": "2016",
    "kind": "series"
   },
   {
-   "title": "Animal Kingdom",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Krull",
-   "year": "2006",
-   "kind": "movie"
-  },
-  {
-   "title": "It’s Always Sunny in Philadelphia, Seasons 1-5",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Mutiny",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Campus Drivers",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Firefly",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Toy Story 5",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Doctor Strange in the Multiverse of Madness",
-   "year": "2022",
-   "kind": "movie"
-  },
-  {
-   "title": "Based On a True Story",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Iron Man",
-   "year": "2008",
-   "kind": "movie"
-  },
-  {
-   "title": "It’s Always Sunny in Philadelphia, Seasons 6-10",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Grinch",
-   "year": "2018",
-   "kind": "movie"
-  },
-  {
-   "title": "Hacks",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Captain America: Brave New World",
-   "year": "2025",
-   "kind": "movie"
-  },
-  {
-   "title": "The Night Manager",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "White Christmas",
-   "year": "2000",
-   "kind": "movie"
-  },
-  {
-   "title": "The Dark Knight",
-   "year": "2008",
-   "kind": "movie"
-  },
-  {
-   "title": "Avengers: Age of Ultron",
-   "year": "2015",
-   "kind": "movie"
-  },
-  {
-   "title": "Lethal Weapon",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Florist",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Inception",
-   "year": "2010",
-   "kind": "movie"
-  },
-  {
-   "title": "BLEACH: Thousand-Year Blood War (English), Pt. 4",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Year Without a Santa Claus",
-   "year": "1974",
-   "kind": "movie"
-  },
-  {
-   "title": "A Garfield Christmas Special",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Drink Coffee, Talk Fast: A Documentary About Gilmore Girls",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "The Strike Series",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Dead-End Job",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Violent Night 2",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Bridget Jones's Diary",
-   "year": "2001",
-   "kind": "movie"
-  },
-  {
-   "title": "Mad Men",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Bull",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "No Sudden Move",
-   "year": "2022",
-   "kind": "movie"
-  },
-  {
-   "title": "Andrew Tate: Toxic Empire",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Shawshank Redemption",
-   "year": "1994",
-   "kind": "movie"
-  },
-  {
-   "title": "The Drama",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Jack Frost",
-   "year": "1998",
-   "kind": "movie"
-  },
-  {
-   "title": "Lord of the Flies",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Michael",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "The Office",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Ref",
-   "year": "1994",
-   "kind": "movie"
-  },
-  {
-   "title": "The Matrix",
-   "year": "1999",
-   "kind": "movie"
-  },
-  {
-   "title": "Chicago PD",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "World War II with Tom Hanks",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "One Day at a Time (2017)",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Dallas (Original)",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Fight Club",
-   "year": "1999",
-   "kind": "movie"
-  },
-  {
-   "title": "Django Unchained",
-   "year": "2012",
-   "kind": "movie"
-  },
-  {
-   "title": "Happy's Place",
+   "title": "Maxton Hall - The World Between Us",
    "year": "2024",
    "kind": "series"
   },
   {
-   "title": "Night of the Living Dead",
-   "year": "2008",
-   "kind": "movie"
-  },
-  {
-   "title": "Under the Dome, Complete Series",
+   "title": "The Good Place",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Chernobyl (VF)",
-   "year": null,
+   "title": "The Good Daughter",
+   "year": "2026",
    "kind": "series"
   },
   {
-   "title": "An Elf's Story",
-   "year": null,
+   "title": "Law & Order",
+   "year": "1990",
    "kind": "series"
   },
   {
-   "title": "Bad Santa",
-   "year": "2003",
-   "kind": "movie"
-  },
-  {
-   "title": "Everybody Hates Chris",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Holiday Ever After: A Disney World Wish Come True",
+   "title": "Way of the Warrior Kid",
    "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "Heartland",
-   "year": null,
+   "title": "Animal Control",
+   "year": "2023",
    "kind": "series"
   },
   {
-   "title": "A Scanner Darkly",
-   "year": "2006",
-   "kind": "movie"
-  },
-  {
-   "title": "Death Comes to Pemberley",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Blue Heron",
+   "title": "The Sheep Detectives",
    "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "9/11: Cleared for Chaos",
+   "title": "Curb Your Enthusiasm",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Just Friends",
+   "title": "Pride & Prejudice",
    "year": "2005",
    "kind": "movie"
   },
   {
-   "title": "Southern Charm",
+   "title": "Teen Titans",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Life Below Zero",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Survivor",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "TNT's A Christmas Carol",
-   "year": "2024",
-   "kind": "movie"
-  },
-  {
-   "title": "Newlyweds",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "The Fight Before Christmas",
+   "title": "Clashing Through the Snow",
    "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "Xena: Warrior Princess",
+   "title": "DC's Legends of Tomorrow",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "LA BOLA NEGRA",
+   "title": "90 Day Florida",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Red One",
+   "year": "2025",
+   "kind": "movie"
+  },
+  {
+   "title": "De Gaulle: Résistance (part 1) (Subtitled)",
    "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "The Revenant",
-   "year": "2015",
-   "kind": "movie"
-  },
-  {
-   "title": "Real Genius",
-   "year": "2007",
-   "kind": "movie"
-  },
-  {
-   "title": "Twin Peaks: A Limited Event Series",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Black Panther: Wakanda Forever",
-   "year": "2022",
-   "kind": "movie"
-  },
-  {
-   "title": "Maurice Sendak's Little Bear",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Line of Fire",
-   "year": "2026",
-   "kind": "series"
-  },
-  {
-   "title": "Alone",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Bend of the River",
-   "year": "1952",
-   "kind": "movie"
-  },
-  {
-   "title": "Drop Dead Diva",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The 'Burbs",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Spaceballs",
-   "year": "1987",
-   "kind": "movie"
-  },
-  {
-   "title": "Dr. Death",
+   "title": "FX's A Christmas Carol",
    "year": null,
    "kind": "series"
   },
@@ -3678,27 +2981,412 @@
    "kind": "series"
   },
   {
+   "title": "Outlander: Blood of My Blood",
+   "year": "2025",
+   "kind": "series"
+  },
+  {
+   "title": "Victorian Psycho",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Fall and Rise of Reggie Dinkins",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+   "year": "2023",
+   "kind": "movie"
+  },
+  {
+   "title": "Widow's Bay",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "WWE Raw",
+   "year": "1993",
+   "kind": "series"
+  },
+  {
+   "title": "The Jetsons",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Strike: The Ink Black Heart",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Shop Around the Corner",
+   "year": "1940",
+   "kind": "movie"
+  },
+  {
+   "title": "Boston Blue",
+   "year": "2025",
+   "kind": "series"
+  },
+  {
+   "title": "Mistletoe Murders",
+   "year": "2024",
+   "kind": "series"
+  },
+  {
+   "title": "Ballers",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Fjord",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Batman",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Buddy",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "C.B. Strike: Lethal White",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Christmas With the Kranks",
+   "year": "2006",
+   "kind": "movie"
+  },
+  {
+   "title": "Dune: Prophecy",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Avengers: Infinity War",
+   "year": "2018",
+   "kind": "movie"
+  },
+  {
+   "title": "Everybody Loves Raymond",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Brooklyn Nine-Nine",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Smurfs",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Disclosure Day",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Illumination Presents: Dr. Seuss' The Grinch",
+   "year": "2018",
+   "kind": "movie"
+  },
+  {
+   "title": "Outlander",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Fall 2: Deadpoint",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Masters of the Universe",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Die Hard",
+   "year": "1988",
+   "kind": "movie"
+  },
+  {
+   "title": "The Flash (Reboot)",
+   "year": null,
+   "kind": "series"
+  },
+  {
    "title": "Love Actually",
    "year": "2003",
    "kind": "movie"
   },
   {
-   "title": "Carlito's Way",
-   "year": "1993",
-   "kind": "movie"
+   "title": "P-Valley",
+   "year": "2020",
+   "kind": "series"
   },
   {
-   "title": "It’s Always Sunny In Philadelphia, Seasons 11-15",
+   "title": "The Remarried Empress",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Miracle Workers",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Harry Potter and the Prisoner of Azkaban",
-   "year": "2004",
+   "title": "The Weight",
+   "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "P-Valley",
+   "title": "Deadpool & Wolverine",
+   "year": "2024",
+   "kind": "movie"
+  },
+  {
+   "title": "The Magic Faraway Tree",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Will & Grace (The Revival)",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Forgotten Island",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Interstellar",
+   "year": "2014",
+   "kind": "movie"
+  },
+  {
+   "title": "The History of Concrete",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Backrooms",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "White Christmas",
+   "year": "2000",
+   "kind": "movie"
+  },
+  {
+   "title": "Wonder Woman",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Better Off Ted",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Kung Fu: The Legend Continues",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "X-Men",
+   "year": "2000",
+   "kind": "movie"
+  },
+  {
+   "title": "The Magicians",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Crystal Lake",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Twin Peaks",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "You've Got Mail",
+   "year": "1999",
+   "kind": "movie"
+  },
+  {
+   "title": "Frosty the Snowman",
+   "year": "2021",
+   "kind": "movie"
+  },
+  {
+   "title": "Psych",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Captain America: Brave New World",
+   "year": "2025",
+   "kind": "movie"
+  },
+  {
+   "title": "Doctor Strange in the Multiverse of Madness",
+   "year": "2022",
+   "kind": "movie"
+  },
+  {
+   "title": "Northern Exposure",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Doc (US)",
+   "year": "2025",
+   "kind": "series"
+  },
+  {
+   "title": "How the Grinch Stole Christmas",
+   "year": "2000",
+   "kind": "movie"
+  },
+  {
+   "title": "Batman",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Justice League Unlimited",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Uprising",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Lowdown",
+   "year": "2025",
+   "kind": "series"
+  },
+  {
+   "title": "The Chosen, Seasons 1-5",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "True Detective",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Blade Runner 2049",
+   "year": "2017",
+   "kind": "movie"
+  },
+  {
+   "title": "The Avengers",
+   "year": "2012",
+   "kind": "movie"
+  },
+  {
+   "title": "Rome, Seasons 1 & 2",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Batman",
+   "year": "2022",
+   "kind": "movie"
+  },
+  {
+   "title": "Chernobyl",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "World War II with Tom Hanks",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Shang-Chi and the Legend of the Ten Rings",
+   "year": "2021",
+   "kind": "movie"
+  },
+  {
+   "title": "The Grinch",
+   "year": "2018",
+   "kind": "movie"
+  },
+  {
+   "title": "ThunderCats, The Complete Series (Original Series)",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Mortal Kombat II",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Harry Potter and the Philosopher's Stone",
+   "year": "2001",
+   "kind": "movie"
+  },
+  {
+   "title": "The Beast",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Avengers: Age of Ultron",
+   "year": "2015",
+   "kind": "movie"
+  },
+  {
+   "title": "Drummer Boy",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "CB Strike: Troubled Blood",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Fugitive",
+   "year": "2016",
+   "kind": "movie"
+  },
+  {
+   "title": "The Our Gang Collection",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Iron Man",
+   "year": "2008",
+   "kind": "movie"
+  },
+  {
+   "title": "The Day of the Jackal",
    "year": null,
    "kind": "series"
   },
@@ -3708,89 +3396,34 @@
    "kind": "movie"
   },
   {
-   "title": "The Best Christmas Pageant Ever",
-   "year": "2024",
-   "kind": "movie"
-  },
-  {
-   "title": "The Snowman and the Snowdog",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Tyler Perry's Sistas",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Harry Potter and the Chamber of Secrets",
-   "year": "2002",
-   "kind": "movie"
-  },
-  {
-   "title": "Snowpiercer",
-   "year": "2014",
-   "kind": "movie"
-  },
-  {
-   "title": "United States of Tara",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Guardians of the Galaxy Vol. 3",
-   "year": "2023",
-   "kind": "movie"
-  },
-  {
-   "title": "Predator: Badlands",
-   "year": "2025",
-   "kind": "movie"
-  },
-  {
-   "title": "A Christmas Story",
-   "year": "1983",
-   "kind": "movie"
-  },
-  {
-   "title": "Prep and Landing",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Beast",
+   "title": "Toy Story 5",
    "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "Hidden Figures",
-   "year": "2016",
+   "title": "Focker In-Law",
+   "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "Peaky Blinders",
+   "title": "Lethal Weapon, Complete Series",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Love Story: John F. Kennedy Jr. & Carolyn Bessette",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Fifty Shades of Grey",
-   "year": "2015",
+   "title": "Dear Zachary: A Letter To a Son About His Father",
+   "year": "2008",
    "kind": "movie"
   },
   {
-   "title": "Ghosts, Seasons 1-5",
+   "title": "Eureka",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Boston Blue",
-   "year": "2025",
-   "kind": "series"
+   "title": "The Lord of the Rings: The Fellowship of the Ring",
+   "year": "2001",
+   "kind": "movie"
   },
   {
    "title": "Ghosts: The Possession of Button House",
@@ -3798,44 +3431,209 @@
    "kind": "movie"
   },
   {
-   "title": "The Mongoose",
+   "title": "Jack Frost",
+   "year": "1998",
+   "kind": "movie"
+  },
+  {
+   "title": "Living Single",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Planes, Trains and Automobiles",
+   "year": "1987",
+   "kind": "movie"
+  },
+  {
+   "title": "Digger",
    "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "The Golden Girls",
+   "title": "Chuck",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "A Knight of the Seven Kingdoms",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Santa Claus Is Comin' to Town",
-   "year": "2021",
+   "title": "Supergirl",
+   "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "Voltron: Legendary Defender",
+   "title": "Mutiny",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Blazing Saddles",
+   "year": "2016",
+   "kind": "movie"
+  },
+  {
+   "title": "Dead-End Job",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "John Carpenter's Vampires",
+   "year": "2006",
+   "kind": "movie"
+  },
+  {
+   "title": "The West Wing",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "The Lord of the Rings: The Return of the King",
-   "year": "2003",
+   "title": "Inception",
+   "year": "2010",
    "kind": "movie"
   },
   {
-   "title": "Harry Potter and the Order of the Phoenix",
-   "year": "2007",
-   "kind": "movie"
-  },
-  {
-   "title": "Ghosts",
+   "title": "Animal Kingdom",
    "year": null,
    "kind": "series"
+  },
+  {
+   "title": "Samurai Jack, Seasons 1-5",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Ref",
+   "year": "1994",
+   "kind": "movie"
+  },
+  {
+   "title": "The Dark Knight",
+   "year": "2008",
+   "kind": "movie"
+  },
+  {
+   "title": "LA BOLA NEGRA",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Sense and Sensibility",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Phony",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Colin From Accounts",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Emergency!",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "CHiPs",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Heat",
+   "year": "1995",
+   "kind": "movie"
+  },
+  {
+   "title": "Harry Potter and the Chamber of Secrets",
+   "year": "2002",
+   "kind": "movie"
+  },
+  {
+   "title": "Just Friends",
+   "year": "2005",
+   "kind": "movie"
+  },
+  {
+   "title": "The Strike Series",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Last of Us",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Spirited",
+   "year": "2022",
+   "kind": "movie"
+  },
+  {
+   "title": "The Rehearsal",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Good Will Hunting",
+   "year": "1997",
+   "kind": "movie"
+  },
+  {
+   "title": "Twin Peaks, The Complete Original Series",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Hell on Wheels",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Revenant",
+   "year": "2015",
+   "kind": "movie"
+  },
+  {
+   "title": "Kubo and the Two Strings",
+   "year": "2016",
+   "kind": "movie"
+  },
+  {
+   "title": "Chilling Adventures of Sabrina",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Blade: The Series",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Will Trent",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Fawlty Towers",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Paw Patrol: The Dino Movie",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Supergirl",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Black Panther: Wakanda Forever",
+   "year": "2022",
+   "kind": "movie"
   },
   {
    "title": "The Holdovers",
@@ -3843,22 +3641,107 @@
    "kind": "movie"
   },
   {
+   "title": "Line of Fire",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Holiday Ever After: A Disney World Wish Come True",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Christmas Setup",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Rockford Files TV Movies, The Complete TV Movie Collection",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Curse of Oak Island",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Violent Night 2",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Yaga",
+   "year": "2026",
+   "kind": "series"
+  },
+  {
+   "title": "Stargate",
+   "year": "1994",
+   "kind": "movie"
+  },
+  {
+   "title": "Guardians of the Galaxy Vol. 3",
+   "year": "2023",
+   "kind": "movie"
+  },
+  {
+   "title": "Harry Potter and the Prisoner of Azkaban",
+   "year": "2004",
+   "kind": "movie"
+  },
+  {
+   "title": "Looking for Alaska",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Wrecking Crew",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Sex and the City",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Band of Brothers",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Hershey",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Case Of: JonBenét Ramsey",
+   "year": null,
+   "kind": "series"
+  },
+  {
    "title": "Klaus",
    "year": "2019",
    "kind": "movie"
   },
   {
-   "title": "Fleabag",
+   "title": "McMafia",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Harry Potter and the Goblet of Fire",
-   "year": "2005",
+   "title": "The Marvels",
+   "year": "2023",
    "kind": "movie"
   },
   {
-   "title": "Godzilla Minus Zero",
+   "title": "A Knight of the Seven Kingdoms",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "NAZA",
    "year": "2026",
    "kind": "movie"
   },
@@ -3868,23 +3751,78 @@
    "kind": "movie"
   },
   {
-   "title": "Mr Inbetween",
+   "title": "The Chair Company",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Spider-Man: Across the Spider-Verse",
-   "year": "2023",
+   "title": "The 12 Dates of Christmas",
+   "year": "2026",
    "kind": "movie"
   },
   {
-   "title": "Fanboy & Chum Chum, Orange Collection",
+   "title": "Harry Potter and the Goblet of Fire",
+   "year": "2005",
+   "kind": "movie"
+  },
+  {
+   "title": "Fifty Shades of Grey",
+   "year": "2015",
+   "kind": "movie"
+  },
+  {
+   "title": "The Last Ship",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Meet Joe Black",
-   "year": "1998",
+   "title": "China Beach",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Harry Potter and the Deathly Hallows: Part 2",
+   "year": "2011",
+   "kind": "movie"
+  },
+  {
+   "title": "Static Shock",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Best Christmas Pageant Ever",
+   "year": "2024",
+   "kind": "movie"
+  },
+  {
+   "title": "Harry Potter and the Deathly Hallows: Part 1",
+   "year": "2010",
+   "kind": "movie"
+  },
+  {
+   "title": "The 100",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "A Christmas Story",
+   "year": "1983",
+   "kind": "movie"
+  },
+  {
+   "title": "Homicide: Life On the Street",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Riverdale",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Family Stone",
+   "year": "2005",
    "kind": "movie"
   },
   {
@@ -3893,42 +3831,17 @@
    "kind": "series"
   },
   {
-   "title": "A Story of Derry",
-   "year": "2026",
+   "title": "Godzilla Minus One",
+   "year": "2023",
    "kind": "movie"
   },
   {
-   "title": "The Star",
-   "year": "2017",
+   "title": "Maze Runner: The Scorch Trials",
+   "year": "2015",
    "kind": "movie"
   },
   {
-   "title": "Doctor Who, The Christopher Eccleston & David Tennant Years",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Heartland",
-   "year": "2026",
-   "kind": "movie"
-  },
-  {
-   "title": "Chernobyl",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "1883",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "The Case Of: JonBenét Ramsey",
-   "year": null,
-   "kind": "series"
-  },
-  {
-   "title": "Parks and Recreation",
+   "title": "Prep and Landing",
    "year": null,
    "kind": "series"
   },
@@ -3938,7 +3851,62 @@
    "kind": "movie"
   },
   {
-   "title": "True Detective",
+   "title": "A Christmas Carol",
+   "year": "1984",
+   "kind": "movie"
+  },
+  {
+   "title": "Tokyo Godfathers",
+   "year": "2003",
+   "kind": "movie"
+  },
+  {
+   "title": "The Mongoose",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Gotham",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Murder, She Wrote",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Heartland",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Terror",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Expanse",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Originals",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "Camp Lazlo!",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "The Gilded Age: Seasons 1-3",
+   "year": null,
+   "kind": "series"
+  },
+  {
+   "title": "A Miser Brothers' Christmas",
    "year": null,
    "kind": "series"
   },
@@ -3948,15 +3916,55 @@
    "kind": "movie"
   },
   {
-   "title": "The Real Housewives of Salt Lake City",
+   "title": "Leave It to Beaver",
    "year": null,
    "kind": "series"
   },
   {
-   "title": "Spider-Man: The Animated Series",
-   "year": null,
+   "title": "S.W.A.T. Exiles",
+   "year": "2026",
    "kind": "series"
+  },
+  {
+   "title": "Godzilla Minus Zero",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "A Story of Derry",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "A Talent for Murder",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Allen",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Insidious: Out of the Further",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "A Dog's Perfect Christmas",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "Mayday",
+   "year": "2026",
+   "kind": "movie"
+  },
+  {
+   "title": "The Shawshank Redemption",
+   "year": "1994",
+   "kind": "movie"
   }
  ],
- "updated": "2026-12-12T03:58:25Z"
+ "updated": "2026-12-16T09:46:23Z"
 }
