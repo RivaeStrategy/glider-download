@@ -27,6 +27,15 @@ mixed, Home's Top 30). Since November 19, 2026 (version 3) also:
   Simkl's IMDb rating for shows), and the new and acclaimed titles not on any chart come last.
   No paid chart service (Max, November 19, 2026).
 
+Since December 19, 2026 (version 4, GTV-282) also:
+
+- "holidays": well-known films of each holiday, {"christmas": [{"title", "year"}], "halloween": ...,
+  "thanksgiving", "valentines", "easter"}, copied from holidays.json next to this file (kept by hand,
+  no network call and no OMDb request). The apps match them against the playlist like the trending
+  titles, for the holiday rows on Movies and Series and Home and the Holiday chip on Search. A list may
+  also say "kind": "series" on an entry; the default is a movie. A missing or broken file is left out
+  and the charts still go out without it.
+
 Older builds read only movies, shows and trending, which stay as they were. Runs on Tuesdays and
 Fridays in the public glider-download repo; the apps read it from raw.githubusercontent.com.
 Stdlib and curl only. Usage: OMDB_KEY=... top10.py OUT.json
@@ -61,6 +70,8 @@ DEEP_WEIGHTS = {**WEIGHTS, "Netflix World": 0.6, "Netflix World (non-English)": 
 KEEP_PER_KIND = 30
 KEEP_TRENDING = 60  # a playlist missing some still fills Home's 30
 KEEP_RANKED = 450
+HOLIDAYS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "holidays.json")
+HOLIDAY_KEYS = ("christmas", "halloween", "thanksgiving", "valentines", "easter")
 
 
 def fetch(url):
@@ -233,6 +244,42 @@ def ranked_list(charts, known, acclaimed):
     return [{"title": t["title"], "year": t["year"], "kind": t["kind"]} for t in out[:KEEP_RANKED]]
 
 
+def holiday_lists(path=HOLIDAYS):
+    """The hand-kept holiday lists from holidays.json, cleaned: {holiday: [{"title", "year"}]}, or None
+    when the file is missing or isn't one. An entry with no title and a repeat of the same title and year
+    are dropped; a year that isn't four digits is left blank and a kind other than "series" is a movie.
+    Only the five known holidays are kept, and one with nothing left is left out."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            raw = json.load(f)
+    except (OSError, ValueError) as e:
+        print(f"holidays skipped: {e}")
+        return None
+    if not isinstance(raw, dict):
+        print("holidays skipped: not an object")
+        return None
+    out = {}
+    for name in HOLIDAY_KEYS:
+        seen, items = set(), []
+        for e in raw.get(name) or []:
+            title = (e.get("title") or "").strip() if isinstance(e, dict) else ""
+            if not title:
+                continue
+            year = str(e.get("year") or "").strip()
+            year = year if re.fullmatch(r"\d{4}", year) else None
+            kind = "series" if e.get("kind") == "series" else None
+            if (key(title), year, kind) in seen:
+                continue
+            seen.add((key(title), year, kind))
+            item = {"title": title, "year": year}
+            if kind:
+                item["kind"] = kind
+            items.append(item)
+        if items:
+            out[name] = items
+    return out or None
+
+
 def netflix_lists(charts):
     """Netflix's own lists, Canada, the US, then the world, each title once: {"movies": [...], "shows": [...]}."""
     order = ["Netflix CA", "Netflix US", "Netflix World", "Netflix World (non-English)"]
@@ -292,8 +339,9 @@ def main(path, use_omdb=True):
     ranked = ranked_list(deep, known, acclaimed)
     netflix_own = netflix_lists({c: deep.get(c, {"movie": [], "series": []}) for c in
                                  ("Netflix CA", "Netflix US", "Netflix World", "Netflix World (non-English)")})
+    holidays = holiday_lists()
     out = {
-        "version": 3,
+        "version": 4,
         "country": "CA",
         "netflixWeek": week,
         "movies": [entry(t) for t in movies[:KEEP_PER_KIND]],
@@ -301,6 +349,7 @@ def main(path, use_omdb=True):
         "trending": [entry(t) for t in both[:KEEP_TRENDING]],
         "netflix": netflix_own,
         "ranked": ranked,
+        **({"holidays": holidays} if holidays else {}),
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
     with open(path, "w", encoding="utf-8") as f:
@@ -310,7 +359,8 @@ def main(path, use_omdb=True):
         omdb_api.save()
         print(f"OMDb: {omdb_api.asked} requests this run")
     print(f"week {week}: {len(out['movies'])} movies, {len(out['shows'])} shows, {len(out['trending'])} trending, "
-          f"{len(ranked)} ranked, Netflix {len(netflix_own['movies'])} movies and {len(netflix_own['shows'])} shows")
+          f"{len(ranked)} ranked, Netflix {len(netflix_own['movies'])} movies and {len(netflix_own['shows'])} shows, "
+          f"holidays {', '.join(f'{k} {len(v)}' for k, v in (holidays or {}).items()) or 'none'}")
 
 
 if __name__ == "__main__":

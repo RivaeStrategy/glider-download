@@ -2,7 +2,8 @@
 # the long "ranked" list and Netflix's own lists that order every poster row. Lives in
 # RivaeStrategy/glider-download as .github/workflows/charts.yml (a public repo, so Actions cost
 # nothing there), next to charts/top10.py and charts/trending.py. The copies in tuner-iptv's
-# tools/charts are the ones to edit (also omdb.py). Needs the OMDB_KEY secret in that repo.
+# tools/charts are the ones to edit (also omdb.py and holidays.json, the hand-kept holiday lists
+# top10.py puts in the file, GTV-282). Needs the OMDB_KEY secret in that repo.
 # charts/omdb-cache.json keeps OMDb's answers between runs; the job commits it with the charts.
 name: Top 10 charts
 
