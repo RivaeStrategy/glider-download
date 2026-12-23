@@ -164,17 +164,6 @@
 "imdbRating": "7.6",
 "imdbVotes": "728"
 },
-"i=tt10329560": {
-"Metascore": "N/A",
-"Released": "23 Jan 2026",
-"Title": "H Is for Hawk",
-"Type": "movie",
-"Year": "2025",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "74"
-},
 "i=tt10374142": {
 "Metascore": "N/A",
 "Released": "10 Mar 2018",
@@ -247,7 +236,7 @@
 "Title": "Yellowjackets",
 "Type": "series",
 "Year": "2021–",
-"asked": "2026-11-20",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "7.7",
 "imdbVotes": "117,471"
@@ -346,7 +335,7 @@
 "Title": "Percy Jackson and the Olympians",
 "Type": "series",
 "Year": "2023–",
-"asked": "2026-11-20",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "7.0",
 "imdbVotes": "54,328"
@@ -390,21 +379,10 @@
 "Title": "MasterChef: The Professionals",
 "Type": "series",
 "Year": "2008–",
-"asked": "2026-11-18",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "7.8",
 "imdbVotes": "594"
-},
-"i=tt12850068": {
-"Metascore": "N/A",
-"Released": "12 Nov 2027",
-"Title": "Seasons",
-"Type": "movie",
-"Year": "2027",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
 },
 "i=tt12915960": {
 "Metascore": "N/A",
@@ -462,15 +440,15 @@
 "imdbVotes": "N/A"
 },
 "i=tt13652154": {
-"Metascore": "88",
+"Metascore": "87",
 "Released": "13 Nov 2026",
 "Title": "Mouse",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-11-19",
+"asked": "2026-12-23",
 "found": true,
-"imdbRating": "8.0",
-"imdbVotes": "295"
+"imdbRating": "7.7",
+"imdbVotes": "764"
 },
 "i=tt13964560": {
 "Metascore": "40",
@@ -538,6 +516,17 @@
 "imdbRating": "7.5",
 "imdbVotes": "68,555"
 },
+"i=tt14330440": {
+"Metascore": "N/A",
+"Released": "30 Jun 2021",
+"Title": "Tuttle Twins",
+"Type": "series",
+"Year": "2021–",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "7.2",
+"imdbVotes": "1,359"
+},
 "i=tt14371256": {
 "Metascore": "31",
 "Released": "23 Oct 2026",
@@ -604,6 +593,17 @@
 "imdbRating": "5.9",
 "imdbVotes": "38"
 },
+"i=tt15040002": {
+"Metascore": "N/A",
+"Released": "06 Apr 2023",
+"Title": "CoComelon Lane",
+"Type": "series",
+"Year": "2023–2026",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "3.0",
+"imdbVotes": "1,113"
+},
 "i=tt15095848": {
 "Metascore": "N/A",
 "Released": "13 Nov 2026",
@@ -636,6 +636,28 @@
 "found": true,
 "imdbRating": "7.5",
 "imdbVotes": "823"
+},
+"i=tt15402976": {
+"Metascore": "N/A",
+"Released": "10 Aug 2021",
+"Title": "Untold",
+"Type": "series",
+"Year": "2021–",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "7.2",
+"imdbVotes": "10,339"
+},
+"i=tt15428778": {
+"Metascore": "N/A",
+"Released": "08 Jan 2023",
+"Title": "Mayfair Witches",
+"Type": "series",
+"Year": "2023–",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "6.2",
+"imdbVotes": "20,226"
 },
 "i=tt15715850": {
 "Metascore": "N/A",
@@ -764,7 +786,7 @@
 "Title": "Blade Runner 2099",
 "Type": "series",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -889,6 +911,17 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
+},
+"i=tt22084616": {
+"Metascore": "66",
+"Released": "31 Jul 2026",
+"Title": "Spider-Man: Brand New Day",
+"Type": "movie",
+"Year": "2026",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "8.0",
+"imdbVotes": "327,986"
 },
 "i=tt22526100": {
 "Metascore": "67",
@@ -1055,6 +1088,17 @@
 "imdbRating": "7.3",
 "imdbVotes": "3,018"
 },
+"i=tt27733119": {
+"Metascore": "N/A",
+"Released": "16 Mar 2026",
+"Title": "DreamQuil",
+"Type": "movie",
+"Year": "2026",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "N/A",
+"imdbVotes": "N/A"
+},
 "i=tt27739255": {
 "Metascore": "58",
 "Released": "25 Sep 2026",
@@ -1204,7 +1248,7 @@
 "Title": "Above the Below",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -1231,27 +1275,27 @@
 "imdbRating": "8.6",
 "imdbVotes": "122"
 },
+"i=tt29873948": {
+"Metascore": "N/A",
+"Released": "30 Apr 2027",
+"Title": "The Legend of Zelda",
+"Type": "movie",
+"Year": "2027",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "N/A",
+"imdbVotes": "N/A"
+},
 "i=tt29929002": {
 "Metascore": "N/A",
 "Released": "09 Jun 2024",
 "Title": "Austin",
 "Type": "series",
 "Year": "2024–",
-"asked": "2026-11-19",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "7.5",
 "imdbVotes": "403"
-},
-"i=tt30051064": {
-"Metascore": "N/A",
-"Released": "20 Sep 2026",
-"Title": "American Hostage",
-"Type": "series",
-"Year": "2026–",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
 },
 "i=tt30135000": {
 "Metascore": "N/A",
@@ -1285,17 +1329,6 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "25"
-},
-"i=tt30343245": {
-"Metascore": "N/A",
-"Released": "05 Nov 2027",
-"Title": "Naughty",
-"Type": "movie",
-"Year": "2027",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
 },
 "i=tt31038430": {
 "Metascore": "N/A",
@@ -1419,15 +1452,15 @@
 "imdbVotes": "493"
 },
 "i=tt31378509": {
-"Metascore": "N/A",
+"Metascore": "67",
 "Released": "18 Dec 2026",
 "Title": "Dune: Part Three",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
+"imdbRating": "7.9",
+"imdbVotes": "38,662"
 },
 "i=tt31438328": {
 "Metascore": "N/A",
@@ -1468,7 +1501,7 @@
 "Title": "The Murder of JonBenét Ramsey",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -1501,7 +1534,7 @@
 "Title": "The Good Daughter",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -1538,28 +1571,6 @@
 "found": true,
 "imdbRating": "7.0",
 "imdbVotes": "2,915"
-},
-"i=tt32063263": {
-"Metascore": "N/A",
-"Released": "22 Mar 2026",
-"Title": "The Forsytes",
-"Type": "series",
-"Year": "2025–",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "6.4",
-"imdbVotes": "2,898"
-},
-"i=tt32102935": {
-"Metascore": "N/A",
-"Released": "21 May 2027",
-"Title": "The Catch",
-"Type": "movie",
-"Year": "2027",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
 },
 "i=tt32135296": {
 "Metascore": "N/A",
@@ -1670,7 +1681,7 @@
 "Title": "Harry Potter: Wizards of Baking",
 "Type": "series",
 "Year": "2024–",
-"asked": "2026-11-18",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "7.3",
 "imdbVotes": "1,622"
@@ -1681,7 +1692,7 @@
 "Title": "12 12 12",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -1796,6 +1807,10 @@
 "imdbRating": "5.8",
 "imdbVotes": "12,543"
 },
+"i=tt33004920": {
+"asked": "2026-12-23",
+"found": false
+},
 "i=tt33043892": {
 "Metascore": "N/A",
 "Released": "11 Jul 2025",
@@ -1857,7 +1872,7 @@
 "Title": "The Black Dagger Brotherhood",
 "Type": "series",
 "Year": "2025–",
-"asked": "2026-11-18",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "6.9",
 "imdbVotes": "1,859"
@@ -2072,7 +2087,7 @@
 "imdbVotes": "31,970"
 },
 "i=tt34346117": {
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": false
 },
 "i=tt34347792": {
@@ -2147,7 +2162,7 @@
 "Title": "Paper Tiger",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-11-18",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "7.0",
 "imdbVotes": "556"
@@ -2185,13 +2200,24 @@
 "imdbRating": "4.2",
 "imdbVotes": "25,379"
 },
+"i=tt34570256": {
+"Metascore": "N/A",
+"Released": "21 Oct 2024",
+"Title": "Contraband: Seized at the Airport",
+"Type": "series",
+"Year": "2024–",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "N/A",
+"imdbVotes": "N/A"
+},
 "i=tt34611096": {
 "Metascore": "N/A",
 "Released": "25 Sep 2026",
 "Title": "The Stunt Driver",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -2224,7 +2250,7 @@
 "Title": "Untitled Jesse Eisenberg Musical Comedy",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -2246,7 +2272,7 @@
 "Title": "Focker-In-Law",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -2301,7 +2327,7 @@
 "Title": "Werwulf",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -2335,6 +2361,17 @@
 "Type": "movie",
 "Year": "2026",
 "asked": "2026-12-18",
+"found": true,
+"imdbRating": "N/A",
+"imdbVotes": "N/A"
+},
+"i=tt35606013": {
+"Metascore": "N/A",
+"Released": "29 Jan 2027",
+"Title": "The Rescue",
+"Type": "movie",
+"Year": "2027",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -2422,7 +2459,7 @@
 "Title": "How to Rob a Bank",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -2449,17 +2486,6 @@
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
 },
-"i=tt35949226": {
-"Metascore": "N/A",
-"Released": "N/A",
-"Title": "Youth",
-"Type": "series",
-"Year": "2026–",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
-},
 "i=tt36064406": {
 "Metascore": "N/A",
 "Released": "N/A",
@@ -2477,7 +2503,7 @@
 "Title": "Adultery",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -2554,7 +2580,7 @@
 "Title": "Pride and Prejudice",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -2675,18 +2701,7 @@
 "Title": "Dig",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
-},
-"i=tt36857537": {
-"Metascore": "N/A",
-"Released": "N/A",
-"Title": "The Blame",
-"Type": "series",
-"Year": "2026–",
-"asked": "2026-11-19",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -2724,17 +2739,6 @@
 "imdbRating": "4.2",
 "imdbVotes": "2,789"
 },
-"i=tt36958312": {
-"Metascore": "N/A",
-"Released": "29 Jul 2026",
-"Title": "The Devil's Mouth",
-"Type": "movie",
-"Year": "2026",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
-},
 "i=tt36983905": {
 "Metascore": "53",
 "Released": "11 Sep 2026",
@@ -2768,17 +2772,6 @@
 "imdbRating": "6.2",
 "imdbVotes": "15"
 },
-"i=tt37187505": {
-"Metascore": "N/A",
-"Released": "N/A",
-"Title": "Tall Tales & Murder",
-"Type": "series",
-"Year": "2026–",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
-},
 "i=tt37196425": {
 "Metascore": "N/A",
 "Released": "N/A",
@@ -2807,7 +2800,7 @@
 "Title": "Hunting Alice Bell",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -2834,17 +2827,6 @@
 "imdbRating": "6.6",
 "imdbVotes": "25,548"
 },
-"i=tt37350966": {
-"Metascore": "N/A",
-"Released": "04 Oct 2026",
-"Title": "The Reluctant Vampire",
-"Type": "series",
-"Year": "2026–",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "6.0",
-"imdbVotes": "183"
-},
 "i=tt37363222": {
 "Metascore": "74",
 "Released": "04 Dec 2026",
@@ -2862,7 +2844,7 @@
 "Title": "Trinity",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -2877,6 +2859,17 @@
 "found": true,
 "imdbRating": "6.8",
 "imdbVotes": "635"
+},
+"i=tt37497791": {
+"Metascore": "N/A",
+"Released": "02 Apr 2026",
+"Title": "Jamie and Sophie: Raising Chelsea",
+"Type": "series",
+"Year": "2026–",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "6.0",
+"imdbVotes": "59"
 },
 "i=tt37510326": {
 "Metascore": "N/A",
@@ -2895,7 +2888,7 @@
 "Title": "Bad Day",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3016,7 +3009,7 @@
 "Title": "Best Pancakes in the County",
 "Type": "movie",
 "Year": "2027",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3077,15 +3070,15 @@
 "imdbVotes": "N/A"
 },
 "i=tt38773219": {
-"Metascore": "N/A",
+"Metascore": "46",
 "Released": "13 Nov 2026",
-"Title": "Ebenezer: A Christmas Carol",
+"Title": "Ebenezer",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
+"imdbRating": "7.2",
+"imdbVotes": "24,178"
 },
 "i=tt38839923": {
 "Metascore": "N/A",
@@ -3126,10 +3119,25 @@
 "Title": "The Unlikely Cook with Awkwafina",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
+},
+"i=tt39031930": {
+"Metascore": "N/A",
+"Released": "23 Nov 2025",
+"Title": "Baddies USA",
+"Type": "series",
+"Year": "2025–",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "8.1",
+"imdbVotes": "36"
+},
+"i=tt39112972": {
+"asked": "2026-12-23",
+"found": false
 },
 "i=tt39123226": {
 "Metascore": "N/A",
@@ -3159,18 +3167,7 @@
 "Title": "Bill's Included",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
-},
-"i=tt39310806": {
-"Metascore": "N/A",
-"Released": "17 Dec 2027",
-"Title": "The Housemaid's Secret",
-"Type": "movie",
-"Year": "2027",
-"asked": "2026-11-19",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3181,7 +3178,7 @@
 "Title": "Clashing Through the Snow",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3275,7 +3272,7 @@
 "imdbVotes": "N/A"
 },
 "i=tt40476444": {
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": false
 },
 "i=tt41240964": {
@@ -3306,7 +3303,7 @@
 "Title": "The Witch Farm",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3365,17 +3362,13 @@
 "Title": "Holiday Baking Championship",
 "Type": "series",
 "Year": "2014–",
-"asked": "2026-11-18",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "7.5",
 "imdbVotes": "707"
 },
 "i=tt42439612": {
 "asked": "2026-12-18",
-"found": false
-},
-"i=tt42496001": {
-"asked": "2026-11-19",
 "found": false
 },
 "i=tt4276618": {
@@ -3388,6 +3381,10 @@
 "found": true,
 "imdbRating": "7.9",
 "imdbVotes": "33,908"
+},
+"i=tt43098190": {
+"asked": "2026-12-23",
+"found": false
 },
 "i=tt43396977": {
 "Metascore": "N/A",
@@ -3483,7 +3480,7 @@
 "Title": "Who the Hell Is Hamish?",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3509,7 +3506,7 @@
 "Title": "The One About Matthew Perry",
 "Type": "series",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3524,6 +3521,17 @@
 "found": true,
 "imdbRating": "7.9",
 "imdbVotes": "165"
+},
+"i=tt45859537": {
+"Metascore": "N/A",
+"Released": "30 Oct 2026",
+"Title": "How to Ruin Diwali",
+"Type": "series",
+"Year": "2026–",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "5.8",
+"imdbVotes": "30"
 },
 "i=tt46658083": {
 "Metascore": "N/A",
@@ -3543,6 +3551,17 @@
 "Type": "series",
 "Year": "2026",
 "asked": "2026-12-09",
+"found": true,
+"imdbRating": "N/A",
+"imdbVotes": "N/A"
+},
+"i=tt47596905": {
+"Metascore": "N/A",
+"Released": "09 Nov 2026",
+"Title": "Doozie's Doghouse",
+"Type": "series",
+"Year": "2026–",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3617,6 +3636,17 @@
 "imdbRating": "5.8",
 "imdbVotes": "222"
 },
+"i=tt50200724": {
+"Metascore": "N/A",
+"Released": "23 Nov 2026",
+"Title": "Billy Bob Thornton Presents: The Mayflower",
+"Type": "series",
+"Year": "2026",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "7.2",
+"imdbVotes": "32"
+},
 "i=tt50289581": {
 "Metascore": "N/A",
 "Released": "25 Nov 2026",
@@ -3650,6 +3680,17 @@
 "imdbRating": "6.9",
 "imdbVotes": "8"
 },
+"i=tt50940908": {
+"Metascore": "N/A",
+"Released": "12 Nov 2026",
+"Title": "The Jigsaw Puzzle Murder",
+"Type": "series",
+"Year": "2026–",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "6.8",
+"imdbVotes": "97"
+},
 "i=tt50986405": {
 "Metascore": "N/A",
 "Released": "02 Dec 2026",
@@ -3660,6 +3701,17 @@
 "found": true,
 "imdbRating": "7.5",
 "imdbVotes": "138"
+},
+"i=tt51383874": {
+"Metascore": "N/A",
+"Released": "04 Dec 2026",
+"Title": "Love Is Blind: South Africa",
+"Type": "series",
+"Year": "2026–",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "N/A",
+"imdbVotes": "N/A"
 },
 "i=tt5172468": {
 "Metascore": "N/A",
@@ -3689,7 +3741,7 @@
 "Title": "Timberlake",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3722,10 +3774,10 @@
 "Title": "The Chosen",
 "Type": "series",
 "Year": "2017–",
-"asked": "2026-11-18",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "9.1",
-"imdbVotes": "72,475"
+"imdbVotes": "73,001"
 },
 "i=tt6151526": {
 "Metascore": "N/A",
@@ -3777,7 +3829,7 @@
 "Title": "The Bodyguard",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3876,7 +3928,7 @@
 "Title": "Love Island Australia",
 "Type": "series",
 "Year": "2018–2025",
-"asked": "2026-11-18",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "5.7",
 "imdbVotes": "1,069"
@@ -3887,7 +3939,7 @@
 "Title": "Harmonia",
 "Type": "movie",
 "Year": "2027",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3920,7 +3972,7 @@
 "Title": "I Am...",
 "Type": "series",
 "Year": "2019–",
-"asked": "2026-11-20",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "7.2",
 "imdbVotes": "980"
@@ -3931,7 +3983,7 @@
 "Title": "November 1963",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3964,7 +4016,7 @@
 "Title": "The Circle",
 "Type": "series",
 "Year": "2020–2024",
-"asked": "2026-11-18",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "7.2",
 "imdbVotes": "9,408"
@@ -3990,17 +4042,6 @@
 "found": true,
 "imdbRating": "6.5",
 "imdbVotes": "9,397"
-},
-"t=187&type=movie": {
-"Metascore": "N/A",
-"Released": "19 Sep 2016",
-"Title": "187",
-"Type": "movie",
-"Year": "2016",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "5.9",
-"imdbVotes": "11"
 },
 "t=2 Broke Girls&type=series": {
 "Metascore": "N/A",
@@ -4028,13 +4069,13 @@
 "imdbRating": "6.8",
 "imdbVotes": "2,048"
 },
-"t=A Dog's Perfect Christmas&type=movie": {
+"t=A Deadly Affair: The Pamela Smart Story&type=movie": {
 "Metascore": "N/A",
-"Released": "N/A",
-"Title": "A Dog's Perfect Christmas",
+"Released": "16 Dec 2026",
+"Title": "A Deadly Affair: The Pamela Smart Story",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-11-19",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -4049,6 +4090,17 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
+},
+"t=All the Money in the World&type=movie": {
+"Metascore": "72",
+"Released": "25 Dec 2017",
+"Title": "All the Money in the World",
+"Type": "movie",
+"Year": "2017",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "6.8",
+"imdbVotes": "97,399"
 },
 "t=Angel&type=series": {
 "Metascore": "N/A",
@@ -4072,16 +4124,9 @@
 "imdbRating": "8.9",
 "imdbVotes": "8,177"
 },
-"t=Avatar: The Last Airbender&type=series": {
-"Metascore": "N/A",
-"Released": "21 Feb 2005",
-"Title": "Avatar: The Last Airbender",
-"Type": "series",
-"Year": "2005–2008",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "9.3",
-"imdbVotes": "457,457"
+"t=Ash Vs. Evil Dead&type=series": {
+"asked": "2026-12-23",
+"found": false
 },
 "t=Avengers: Doomsday&type=movie&y=2026": {
 "Metascore": "N/A",
@@ -4135,16 +4180,16 @@
 "asked": "2026-12-18",
 "found": false
 },
-"t=Black Doves&type=series": {
+"t=Black Sails&type=series": {
 "Metascore": "N/A",
-"Released": "05 Dec 2024",
-"Title": "Black Doves",
+"Released": "25 Jan 2014",
+"Title": "Black Sails",
 "Type": "series",
-"Year": "2024–",
-"asked": "2026-11-18",
+"Year": "2014–2017",
+"asked": "2026-12-23",
 "found": true,
-"imdbRating": "7.2",
-"imdbVotes": "76,581"
+"imdbRating": "8.2",
+"imdbVotes": "127,471"
 },
 "t=Breeder&type=movie&y=2026": {
 "Metascore": "N/A",
@@ -4175,17 +4220,6 @@
 "t=C.B. Strike: The Running Grave&type=series": {
 "asked": "2026-12-16",
 "found": false
-},
-"t=Carolina Caroline&type=movie": {
-"Metascore": "75",
-"Released": "23 Jun 2026",
-"Title": "Carolina Caroline",
-"Type": "movie",
-"Year": "2026",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "6.6",
-"imdbVotes": "7,401"
 },
 "t=Cheers&type=series": {
 "Metascore": "N/A",
@@ -4323,27 +4357,12 @@
 "asked": "2026-12-04",
 "found": false
 },
-"t=Doozie's Doghouse&type=series": {
-"Metascore": "N/A",
-"Released": "09 Nov 2026",
-"Title": "Doozie's Doghouse",
-"Type": "series",
-"Year": "2026–",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
-},
 "t=Dr. Seuss' How the Grinch Stole Christmas&type=movie&y=2000": {
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": false
 },
 "t=Dr. Seuss' The Grinch&type=movie": {
-"asked": "2026-12-12",
-"found": false
-},
-"t=Drink Coffee, Talk Fast: A Documentary About Gilmore Girls&type=movie&y=2026": {
-"asked": "2026-11-19",
+"asked": "2026-12-23",
 "found": false
 },
 "t=Drishyam: The Conclusion&type=movie": {
@@ -4372,6 +4391,17 @@
 "imdbRating": "8.0",
 "imdbVotes": "1,094,313"
 },
+"t=Dune: Part Three&type=movie&y=2026": {
+"Metascore": "67",
+"Released": "18 Dec 2026",
+"Title": "Dune: Part Three",
+"Type": "movie",
+"Year": "2026",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "7.9",
+"imdbVotes": "38,662"
+},
 "t=Dune: Part Two&type=movie&y=2024": {
 "Metascore": "79",
 "Released": "01 Mar 2024",
@@ -4383,6 +4413,17 @@
 "imdbRating": "8.4",
 "imdbVotes": "797,737"
 },
+"t=Eastbound & Down&type=series": {
+"Metascore": "N/A",
+"Released": "15 Feb 2009",
+"Title": "Eastbound & Down",
+"Type": "series",
+"Year": "2009–2013",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "8.2",
+"imdbVotes": "71,372"
+},
 "t=Edge of Winter&type=movie": {
 "Metascore": "50",
 "Released": "02 Aug 2016",
@@ -4393,17 +4434,6 @@
 "found": true,
 "imdbRating": "5.4",
 "imdbVotes": "4,531"
-},
-"t=Fairly OddParents&type=series": {
-"Metascore": "N/A",
-"Released": "30 Mar 2001",
-"Title": "The Fairly OddParents",
-"Type": "series",
-"Year": "2001–2017",
-"asked": "2026-11-20",
-"found": true,
-"imdbRating": "7.2",
-"imdbVotes": "53,150"
 },
 "t=Flight Risk&type=movie": {
 "Metascore": "38",
@@ -4422,7 +4452,7 @@
 "Title": "Friends",
 "Type": "series",
 "Year": "1994–2004",
-"asked": "2026-11-19",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "8.8",
 "imdbVotes": "1,210,578"
@@ -4449,17 +4479,6 @@
 "imdbRating": "7.7",
 "imdbVotes": "215,480"
 },
-"t=Funny Money: The Dane Cook Story&type=movie": {
-"Metascore": "N/A",
-"Released": "29 Sep 2026",
-"Title": "Funny Money: The Dane Cook Story",
-"Type": "movie",
-"Year": "2026",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
-},
 "t=Gabby’s Dollhouse: Makers and Bakers Holiday&type=series": {
 "Metascore": "N/A",
 "Released": "09 Dec 2026",
@@ -4470,6 +4489,17 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
+},
+"t=Game of Thrones&type=series": {
+"Metascore": "N/A",
+"Released": "17 Apr 2011",
+"Title": "Game of Thrones",
+"Type": "series",
+"Year": "2011–2019",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "9.2",
+"imdbVotes": "2,671,155"
 },
 "t=Garfield's Thanksgiving&type=series": {
 "asked": "2026-11-27",
@@ -4501,6 +4531,10 @@
 "imdbRating": "7.4",
 "imdbVotes": "51,004"
 },
+"t=Give Me Some Sugah&type=movie": {
+"asked": "2026-12-23",
+"found": false
+},
 "t=Gossip Girl (Original)&type=series": {
 "asked": "2026-12-09",
 "found": false
@@ -4517,12 +4551,23 @@
 "imdbVotes": "253,574"
 },
 "t=Guarding Stars&type=movie": {
-"asked": "2026-12-12",
+"asked": "2026-12-23",
 "found": false
 },
 "t=Guarding Stars&type=movie&y=2026": {
 "asked": "2026-11-25",
 "found": false
+},
+"t=Haven&type=series": {
+"Metascore": "N/A",
+"Released": "09 Jul 2010",
+"Title": "Haven",
+"Type": "series",
+"Year": "2010–2015",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "7.5",
+"imdbVotes": "44,442"
 },
 "t=Heart of the Beast&type=movie&y=2026": {
 "Metascore": "66",
@@ -4535,16 +4580,16 @@
 "imdbRating": "7.1",
 "imdbVotes": "44,562"
 },
-"t=Heartland&type=movie": {
-"Metascore": "N/A",
-"Released": "22 Sep 1979",
-"Title": "Heartland",
+"t=Home Alone&type=movie&y=1990": {
+"Metascore": "63",
+"Released": "16 Nov 1990",
+"Title": "Home Alone",
 "Type": "movie",
-"Year": "1979",
-"asked": "2026-11-18",
+"Year": "1990",
+"asked": "2026-12-23",
 "found": true,
-"imdbRating": "7.2",
-"imdbVotes": "1,518"
+"imdbRating": "7.8",
+"imdbVotes": "756,350"
 },
 "t=How to Rob a Bank&type=movie&y=2026": {
 "Metascore": "N/A",
@@ -4567,17 +4612,6 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
-},
-"t=I Want Your Sex&type=movie&y=2026": {
-"Metascore": "67",
-"Released": "31 Jul 2026",
-"Title": "I Want Your Sex",
-"Type": "movie",
-"Year": "2026",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "5.8",
-"imdbVotes": "8,878"
 },
 "t=In a Holidaze&type=movie": {
 "Metascore": "N/A",
@@ -4611,6 +4645,17 @@
 "found": true,
 "imdbRating": "6.0",
 "imdbVotes": "31,691"
+},
+"t=It's a Wonderful Life&type=movie&y=1947": {
+"Metascore": "89",
+"Released": "07 Jan 1947",
+"Title": "It's a Wonderful Life",
+"Type": "movie",
+"Year": "1947",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "8.6",
+"imdbVotes": "560,963"
 },
 "t=It’s Always Sunny in Philadelphia, Seasons 6-10&type=series": {
 "asked": "2026-12-04",
@@ -4682,6 +4727,17 @@
 "imdbRating": "8.5",
 "imdbVotes": "34,638"
 },
+"t=Lioness&type=series": {
+"Metascore": "N/A",
+"Released": "23 Jul 2023",
+"Title": "Lioness",
+"Type": "series",
+"Year": "2023–",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "7.9",
+"imdbVotes": "110,609"
+},
 "t=M*A*S*H&type=series": {
 "Metascore": "N/A",
 "Released": "17 Sep 1972",
@@ -4692,17 +4748,6 @@
 "found": true,
 "imdbRating": "8.5",
 "imdbVotes": "70,191"
-},
-"t=Mad Men&type=series": {
-"Metascore": "N/A",
-"Released": "19 Jul 2007",
-"Title": "Mad Men",
-"Type": "series",
-"Year": "2007–2015",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "8.7",
-"imdbVotes": "295,188"
 },
 "t=Mark Rober's CrunchLabs&type=series": {
 "Metascore": "N/A",
@@ -4767,17 +4812,6 @@
 "imdbRating": "7.0",
 "imdbVotes": "262"
 },
-"t=Musk&type=movie&y=2026": {
-"Metascore": "N/A",
-"Released": "16 Oct 2026",
-"Title": "Musk",
-"Type": "movie",
-"Year": "2026",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "N/A",
-"imdbVotes": "N/A"
-},
 "t=NCIS: Los Angeles&type=series": {
 "Metascore": "N/A",
 "Released": "22 Sep 2009",
@@ -4793,17 +4827,6 @@
 "asked": "2026-12-02",
 "found": false
 },
-"t=Never Surrender&type=movie": {
-"Metascore": "N/A",
-"Released": "03 Oct 2010",
-"Title": "Never Surrender",
-"Type": "movie",
-"Year": "2009",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "2.6",
-"imdbVotes": "1,918"
-},
 "t=Night Gallery&type=series": {
 "Metascore": "N/A",
 "Released": "08 Nov 1969",
@@ -4814,17 +4837,6 @@
 "found": true,
 "imdbRating": "7.9",
 "imdbVotes": "6,996"
-},
-"t=North of North&type=series": {
-"Metascore": "N/A",
-"Released": "10 Apr 2025",
-"Title": "North of North",
-"Type": "series",
-"Year": "2025–",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "7.5",
-"imdbVotes": "7,774"
 },
 "t=Obsession&type=movie": {
 "Metascore": "77",
@@ -4892,6 +4904,10 @@
 "imdbRating": "8.6",
 "imdbVotes": "320,027"
 },
+"t=Party Down, Complete Series&type=series": {
+"asked": "2026-12-23",
+"found": false
+},
 "t=Planes, Trains and Automobiles&type=movie&y=1987": {
 "asked": "2026-11-27",
 "found": false
@@ -4944,6 +4960,10 @@
 "imdbRating": "8.4",
 "imdbVotes": "122,117"
 },
+"t=Raising The Cannons&type=series": {
+"asked": "2026-12-23",
+"found": false
+},
 "t=Raw&type=series": {
 "Metascore": "N/A",
 "Released": "08 Sep 2008",
@@ -4955,16 +4975,16 @@
 "imdbRating": "7.2",
 "imdbVotes": "503"
 },
-"t=Reminders of Him&type=movie": {
-"Metascore": "49",
-"Released": "13 Mar 2026",
-"Title": "Reminders of Him",
+"t=Ray Gunn&type=movie&y=2026": {
+"Metascore": "72",
+"Released": "18 Dec 2026",
+"Title": "Ray Gunn",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-11-18",
+"asked": "2026-12-23",
 "found": true,
-"imdbRating": "6.3",
-"imdbVotes": "13,260"
+"imdbRating": "7.5",
+"imdbVotes": "3,300"
 },
 "t=Resident Evil&type=movie&y=2026": {
 "Metascore": "N/A",
@@ -4976,17 +4996,6 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
-},
-"t=Rick and Morty&type=series": {
-"Metascore": "N/A",
-"Released": "02 Dec 2013",
-"Title": "Rick and Morty",
-"Type": "series",
-"Year": "2013–",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "9.0",
-"imdbVotes": "716,348"
 },
 "t=Riverdale&type=series": {
 "Metascore": "N/A",
@@ -5020,17 +5029,6 @@
 "found": true,
 "imdbRating": "7.7",
 "imdbVotes": "49,252"
-},
-"t=Rogue&type=series": {
-"Metascore": "N/A",
-"Released": "03 Apr 2013",
-"Title": "Rogue",
-"Type": "series",
-"Year": "2013–2017",
-"asked": "2026-11-20",
-"found": true,
-"imdbRating": "6.9",
-"imdbVotes": "3,684"
 },
 "t=Roofman&type=movie": {
 "Metascore": "66",
@@ -5066,17 +5064,6 @@
 "asked": "2026-12-09",
 "found": false
 },
-"t=Seinfeld&type=series": {
-"Metascore": "N/A",
-"Released": "05 Jul 1989",
-"Title": "Seinfeld",
-"Type": "series",
-"Year": "1989–1998",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "8.8",
-"imdbVotes": "389,448"
-},
 "t=Selling Sunset&type=series": {
 "Metascore": "N/A",
 "Released": "21 Mar 2019",
@@ -5087,6 +5074,17 @@
 "found": true,
 "imdbRating": "6.5",
 "imdbVotes": "9,397"
+},
+"t=Seraphim Falls&type=movie": {
+"Metascore": "62",
+"Released": "13 Apr 2007",
+"Title": "Seraphim Falls",
+"Type": "movie",
+"Year": "2007",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "6.6",
+"imdbVotes": "37,064"
 },
 "t=Shrek 2&type=movie": {
 "Metascore": "75",
@@ -5154,54 +5152,6 @@
 "imdbRating": "8.1",
 "imdbVotes": "78,557"
 },
-"t=Star Trek: Enterprise&type=series": {
-"Metascore": "N/A",
-"Released": "26 Sep 2001",
-"Title": "Star Trek: Enterprise",
-"Type": "series",
-"Year": "2001–2005",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "7.6",
-"imdbVotes": "65,239"
-},
-"t=Star Trek: Enterprise: The Complete Series&type=series": {
-"asked": "2026-11-18",
-"found": false
-},
-"t=Star Trek: Lower Decks&type=series": {
-"Metascore": "N/A",
-"Released": "06 Aug 2020",
-"Title": "Star Trek: Lower Decks",
-"Type": "series",
-"Year": "2020–2024",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "7.8",
-"imdbVotes": "31,060"
-},
-"t=Star Trek: Picard&type=series": {
-"Metascore": "N/A",
-"Released": "23 Jan 2020",
-"Title": "Star Trek: Picard",
-"Type": "series",
-"Year": "2020–2023",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "7.5",
-"imdbVotes": "102,701"
-},
-"t=Star Trek: Prodigy&type=series": {
-"Metascore": "N/A",
-"Released": "28 Oct 2021",
-"Title": "Star Trek: Prodigy",
-"Type": "series",
-"Year": "2021–2024",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "7.6",
-"imdbVotes": "8,294"
-},
 "t=Star Trek: Strange New Worlds&type=series": {
 "Metascore": "N/A",
 "Released": "05 May 2022",
@@ -5212,21 +5162,6 @@
 "found": true,
 "imdbRating": "8.2",
 "imdbVotes": "80,917"
-},
-"t=Star Trek: The Next Generation&type=series": {
-"Metascore": "N/A",
-"Released": "28 Sep 1987",
-"Title": "Star Trek: The Next Generation",
-"Type": "series",
-"Year": "1987–1994",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "8.7",
-"imdbVotes": "151,836"
-},
-"t=Star Trek: The Next Generation: The Complete Series&type=series": {
-"asked": "2026-11-18",
-"found": false
 },
 "t=Star Trek: The Original Series (Remastered)&type=series": {
 "asked": "2026-11-27",
@@ -5253,17 +5188,6 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
-},
-"t=Street Fighter&type=movie&y=2026": {
-"Metascore": "46",
-"Released": "16 Oct 2026",
-"Title": "Street Fighter",
-"Type": "movie",
-"Year": "2026",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "6.2",
-"imdbVotes": "1,231"
 },
 "t=Supergirl&type=series": {
 "Metascore": "N/A",
@@ -5302,17 +5226,6 @@
 "imdbRating": "7.9",
 "imdbVotes": "50,071"
 },
-"t=Tenet&type=movie&y=2020": {
-"Metascore": "69",
-"Released": "03 Sep 2020",
-"Title": "Tenet",
-"Type": "movie",
-"Year": "2020",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "7.3",
-"imdbVotes": "716,637"
-},
 "t=The Altruists&type=series": {
 "Metascore": "N/A",
 "Released": "19 Nov 2026",
@@ -5323,28 +5236,6 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
-},
-"t=The Americans&type=series": {
-"Metascore": "N/A",
-"Released": "30 Jan 2013",
-"Title": "The Americans",
-"Type": "series",
-"Year": "2013–2018",
-"asked": "2026-11-19",
-"found": true,
-"imdbRating": "8.4",
-"imdbVotes": "127,021"
-},
-"t=The Batman&type=movie&y=2022": {
-"Metascore": "72",
-"Released": "04 Mar 2022",
-"Title": "The Batman",
-"Type": "movie",
-"Year": "2022",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "7.8",
-"imdbVotes": "952,400"
 },
 "t=The Big Bang Theory&type=series": {
 "Metascore": "N/A",
@@ -5367,17 +5258,6 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
-},
-"t=The Borgias&type=series": {
-"Metascore": "N/A",
-"Released": "03 Apr 2011",
-"Title": "The Borgias",
-"Type": "series",
-"Year": "2011–2013",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "7.9",
-"imdbVotes": "56,992"
 },
 "t=The Boss Baby: Family Business&type=movie": {
 "Metascore": "39",
@@ -5404,17 +5284,6 @@
 "found": true,
 "imdbRating": "7.0",
 "imdbVotes": "95,013"
-},
-"t=The Christmas Switch&type=movie": {
-"Metascore": "N/A",
-"Released": "09 Nov 2014",
-"Title": "The Christmas Switch",
-"Type": "movie",
-"Year": "2014",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "5.4",
-"imdbVotes": "496"
 },
 "t=The Dick Van Dyke Show&type=series": {
 "Metascore": "N/A",
@@ -5452,17 +5321,6 @@
 "found": true,
 "imdbRating": "8.0",
 "imdbVotes": "132,634"
-},
-"t=The Good Lawyer&type=movie": {
-"Metascore": "N/A",
-"Released": "09 Dec 2022",
-"Title": "The Good Lawyer",
-"Type": "movie",
-"Year": "2022",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "9.0",
-"imdbVotes": "12"
 },
 "t=The Good Liar&type=movie": {
 "Metascore": "55",
@@ -5652,13 +5510,13 @@
 "asked": "2026-12-12",
 "found": false
 },
-"t=The One About Matthew Perry&type=series": {
+"t=The Only Living Pickpocket in New York&type=movie&y=2026": {
 "Metascore": "N/A",
-"Released": "27 Oct 2026",
-"Title": "The One About Matthew Perry",
-"Type": "series",
+"Released": "27 Jan 2026",
+"Title": "The Only Living Pickpocket in New York",
+"Type": "movie",
 "Year": "2026",
-"asked": "2026-11-19",
+"asked": "2026-12-23",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -5762,6 +5620,17 @@
 "imdbRating": "9.2",
 "imdbVotes": "600,509"
 },
+"t=The Stand&type=series": {
+"Metascore": "N/A",
+"Released": "08 May 1994",
+"Title": "The Stand",
+"Type": "series",
+"Year": "1994",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "7.1",
+"imdbVotes": "41,700"
+},
 "t=The Super Mario Galaxy Movie&type=movie": {
 "Metascore": "37",
 "Released": "01 Apr 2026",
@@ -5796,21 +5665,6 @@
 "imdbRating": "9.3",
 "imdbVotes": "441,233"
 },
-"t=The X-Files, Seasons 1-11&type=series": {
-"asked": "2026-11-18",
-"found": false
-},
-"t=Toy Story 5&type=movie&y=2026": {
-"Metascore": "73",
-"Released": "19 Jun 2026",
-"Title": "Toy Story 5",
-"Type": "movie",
-"Year": "2026",
-"asked": "2026-11-18",
-"found": true,
-"imdbRating": "7.4",
-"imdbVotes": "81,658"
-},
 "t=Trinity&type=series": {
 "Metascore": "N/A",
 "Released": "20 Sep 2009",
@@ -5826,6 +5680,17 @@
 "asked": "2026-12-18",
 "found": false
 },
+"t=Uptown Girls&type=movie": {
+"Metascore": "33",
+"Released": "15 Aug 2003",
+"Title": "Uptown Girls",
+"Type": "movie",
+"Year": "2003",
+"asked": "2026-12-23",
+"found": true,
+"imdbRating": "6.3",
+"imdbVotes": "55,164"
+},
 "t=Verity&type=movie&y=2026": {
 "Metascore": "N/A",
 "Released": "02 Oct 2026",
@@ -5836,6 +5701,10 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
+},
+"t=WWE Raw: John Cena Classic&type=series": {
+"asked": "2026-12-23",
+"found": false
 },
 "t=WWE SmackDown&type=series": {
 "Metascore": "N/A",
@@ -5862,17 +5731,6 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
-},
-"t=Weeds&type=series": {
-"Metascore": "N/A",
-"Released": "07 Aug 2005",
-"Title": "Weeds",
-"Type": "series",
-"Year": "2005–2012",
-"asked": "2026-11-20",
-"found": true,
-"imdbRating": "7.9",
-"imdbVotes": "123,853"
 },
 "t=Westworld&type=series": {
 "Metascore": "N/A",
