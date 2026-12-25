@@ -208,6 +208,17 @@
 "imdbRating": "7.9",
 "imdbVotes": "18,239"
 },
+"i=tt10709628": {
+"Metascore": "N/A",
+"Released": "26 Mar 2018",
+"Title": "Astartes",
+"Type": "series",
+"Year": "2018–",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "9.1",
+"imdbVotes": "2,531"
+},
 "i=tt10794054": {
 "Metascore": "N/A",
 "Released": "N/A",
@@ -449,6 +460,17 @@
 "found": true,
 "imdbRating": "7.7",
 "imdbVotes": "764"
+},
+"i=tt13918446": {
+"Metascore": "N/A",
+"Released": "25 Dec 2026",
+"Title": "Harry Potter",
+"Type": "series",
+"Year": "2026–",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "N/A",
+"imdbVotes": "N/A"
 },
 "i=tt13964560": {
 "Metascore": "40",
@@ -824,6 +846,17 @@
 "imdbRating": "8.0",
 "imdbVotes": "1,184"
 },
+"i=tt21248600": {
+"Metascore": "N/A",
+"Released": "30 Jul 2022",
+"Title": "Chibiverse",
+"Type": "series",
+"Year": "2022–",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "5.3",
+"imdbVotes": "263"
+},
 "i=tt21285562": {
 "Metascore": "49",
 "Released": "28 Aug 2026",
@@ -923,6 +956,17 @@
 "imdbRating": "8.0",
 "imdbVotes": "327,986"
 },
+"i=tt22087494": {
+"Metascore": "N/A",
+"Released": "12 Sep 2022",
+"Title": "Colourblocks",
+"Type": "series",
+"Year": "2022–2024",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "8.6",
+"imdbVotes": "65"
+},
 "i=tt22526100": {
 "Metascore": "67",
 "Released": "23 Sep 2026",
@@ -967,6 +1011,17 @@
 "imdbRating": "6.6",
 "imdbVotes": "179"
 },
+"i=tt23901812": {
+"Metascore": "N/A",
+"Released": "24 Jul 2020",
+"Title": "Hello Neighbor: Welcome to Raven Brooks",
+"Type": "series",
+"Year": "2020–",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "8.7",
+"imdbVotes": "73"
+},
 "i=tt24818230": {
 "Metascore": "N/A",
 "Released": "26 Nov 2026",
@@ -985,6 +1040,17 @@
 "Type": "series",
 "Year": "2026–",
 "asked": "2026-12-18",
+"found": true,
+"imdbRating": "N/A",
+"imdbVotes": "N/A"
+},
+"i=tt26735127": {
+"Metascore": "N/A",
+"Released": "25 Dec 2026",
+"Title": "Jumanji: Open World",
+"Type": "movie",
+"Year": "2026",
+"asked": "2026-12-25",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -1296,6 +1362,17 @@
 "found": true,
 "imdbRating": "7.5",
 "imdbVotes": "403"
+},
+"i=tt30093348": {
+"Metascore": "N/A",
+"Released": "25 Dec 2026",
+"Title": "Mr. Irrelevant: The John Tuggle Story",
+"Type": "movie",
+"Year": "2026",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "N/A",
+"imdbVotes": "N/A"
 },
 "i=tt30135000": {
 "Metascore": "N/A",
@@ -1949,7 +2026,7 @@
 "Title": "Here Come the Irish",
 "Type": "series",
 "Year": "2024–2025",
-"asked": "2026-12-16",
+"asked": "2026-12-25",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "14"
@@ -2320,6 +2397,17 @@
 "found": true,
 "imdbRating": "7.6",
 "imdbVotes": "4,193"
+},
+"i=tt35511966": {
+"Metascore": "86",
+"Released": "02 Dec 2026",
+"Title": "La bola negra",
+"Type": "movie",
+"Year": "2026",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "7.0",
+"imdbVotes": "820"
 },
 "i=tt35514120": {
 "Metascore": "N/A",
@@ -2827,6 +2915,10 @@
 "imdbRating": "6.6",
 "imdbVotes": "25,548"
 },
+"i=tt37316163": {
+"asked": "2026-12-25",
+"found": false
+},
 "i=tt37363222": {
 "Metascore": "74",
 "Released": "04 Dec 2026",
@@ -2892,6 +2984,10 @@
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
+},
+"i=tt37599356": {
+"asked": "2026-12-25",
+"found": false
 },
 "i=tt37654096": {
 "Metascore": "N/A",
@@ -3097,7 +3193,7 @@
 "Title": "Win the Mall",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-16",
+"asked": "2026-12-25",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3222,7 +3318,7 @@
 "Title": "Wentworth: Halfway Home",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-16",
+"asked": "2026-12-25",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3255,7 +3351,7 @@
 "Title": "Chris Harrison's the Vow",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-16",
+"asked": "2026-12-25",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3329,7 +3425,7 @@
 "Title": "The Secret Lives of Mormon Wives: Orange County",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-09",
+"asked": "2026-12-25",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3352,6 +3448,17 @@
 "Type": "series",
 "Year": "2026–",
 "asked": "2026-12-18",
+"found": true,
+"imdbRating": "N/A",
+"imdbVotes": "N/A"
+},
+"i=tt42260082": {
+"Metascore": "N/A",
+"Released": "01 May 2026",
+"Title": "Knight Rider: Declassified",
+"Type": "series",
+"Year": "2026–",
+"asked": "2026-12-25",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -3486,7 +3593,7 @@
 "imdbVotes": "N/A"
 },
 "i=tt44230388": {
-"asked": "2026-12-16",
+"asked": "2026-12-25",
 "found": false
 },
 "i=tt44766123": {
@@ -3532,6 +3639,17 @@
 "found": true,
 "imdbRating": "5.8",
 "imdbVotes": "30"
+},
+"i=tt4604454": {
+"Metascore": "N/A",
+"Released": "16 Dec 2014",
+"Title": "Road to the NHL Winter Classic",
+"Type": "series",
+"Year": "2014–",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "8.5",
+"imdbVotes": "79"
 },
 "i=tt46658083": {
 "Metascore": "N/A",
@@ -3966,6 +4084,17 @@
 "imdbRating": "9.0",
 "imdbVotes": "2,561"
 },
+"i=tt8962124": {
+"Metascore": "N/A",
+"Released": "02 Oct 2020",
+"Title": "Emily in Paris",
+"Type": "series",
+"Year": "2020–2026",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "6.8",
+"imdbVotes": "145,198"
+},
 "i=tt9165134": {
 "Metascore": "N/A",
 "Released": "23 Jul 2019",
@@ -4055,7 +4184,7 @@
 "imdbVotes": "116,616"
 },
 "t=30 Rock, Seasons 1-7 Collection&type=series": {
-"asked": "2026-12-16",
+"asked": "2026-12-25",
 "found": false
 },
 "t=A Body in the Snow: The Trial of Karen Read&type=series": {
@@ -4142,6 +4271,17 @@
 "t=Back to the Future, The Complete Animated Series&type=series": {
 "asked": "2026-12-18",
 "found": false
+},
+"t=Bad Day&type=movie": {
+"Metascore": "N/A",
+"Released": "17 Sep 2022",
+"Title": "Bad Day",
+"Type": "movie",
+"Year": "2008",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "4.1",
+"imdbVotes": "344"
 },
 "t=Bad Day&type=movie&y=2026": {
 "Metascore": "N/A",
@@ -4357,6 +4497,17 @@
 "asked": "2026-12-04",
 "found": false
 },
+"t=Die Hard&type=movie&y=1988": {
+"Metascore": "73",
+"Released": "20 Jul 1988",
+"Title": "Die Hard",
+"Type": "movie",
+"Year": "1988",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "8.2",
+"imdbVotes": "1,050,087"
+},
 "t=Dr. Seuss' How the Grinch Stole Christmas&type=movie&y=2000": {
 "asked": "2026-12-23",
 "found": false
@@ -4434,6 +4585,10 @@
 "found": true,
 "imdbRating": "5.4",
 "imdbVotes": "4,531"
+},
+"t=FX's A Christmas Carol&type=series": {
+"asked": "2026-12-25",
+"found": false
 },
 "t=Flight Risk&type=movie": {
 "Metascore": "38",
@@ -4591,6 +4746,10 @@
 "imdbRating": "7.8",
 "imdbVotes": "756,350"
 },
+"t=How the Grinch Stole Christmas: The Ultimate Edition&type=movie&y=2021": {
+"asked": "2026-12-25",
+"found": false
+},
 "t=How to Rob a Bank&type=movie&y=2026": {
 "Metascore": "N/A",
 "Released": "04 Sep 2026",
@@ -4608,10 +4767,14 @@
 "Title": "I Play Rocky",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-16",
+"asked": "2026-12-25",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
+},
+"t=Illumination Presents: Dr. Seuss' The Grinch&type=movie&y=2018": {
+"asked": "2026-12-25",
+"found": false
 },
 "t=In a Holidaze&type=movie": {
 "Metascore": "N/A",
@@ -4619,7 +4782,7 @@
 "Title": "In a Holidaze",
 "Type": "movie",
 "Year": "2026",
-"asked": "2026-12-16",
+"asked": "2026-12-25",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -4800,6 +4963,17 @@
 "found": true,
 "imdbRating": "6.3",
 "imdbVotes": "97,705"
+},
+"t=Mr. Robot&type=series": {
+"Metascore": "N/A",
+"Released": "24 Jun 2015",
+"Title": "Mr. Robot",
+"Type": "series",
+"Year": "2015–2019",
+"asked": "2026-12-25",
+"found": true,
+"imdbRating": "8.5",
+"imdbVotes": "475,884"
 },
 "t=Ms. Rachel&type=series": {
 "Metascore": "N/A",
@@ -5490,7 +5664,7 @@
 "Title": "The Murder of JonBenét Ramsey",
 "Type": "series",
 "Year": "2026–",
-"asked": "2026-12-16",
+"asked": "2026-12-25",
 "found": true,
 "imdbRating": "N/A",
 "imdbVotes": "N/A"
@@ -5678,6 +5852,10 @@
 },
 "t=Twin Peaks, The Complete Original Series&type=series": {
 "asked": "2026-12-18",
+"found": false
+},
+"t=Unforgiven&type=movie&y=1993": {
+"asked": "2026-12-25",
 "found": false
 },
 "t=Uptown Girls&type=movie": {
